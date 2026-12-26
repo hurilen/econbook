@@ -48,12 +48,12 @@ a:hover {
   border-bottom: 2px solid #8D1919;
 }
 
-/* ===== 左上角头像：1/4 在页面外、3/4 露出，探出角落 ===== */
+/* ===== 左上角头像：顶部 1/4 探出页面，水平与侧边栏左边缘对齐 ===== */
 body::before {
   content: "";
   position: fixed;
   top: -60px;
-  left: -60px;
+  left: 100px;
   width: 240px;
   height: 240px;
   background: url("../images/avatar.jpg") center/cover no-repeat;
