@@ -6,6 +6,9 @@ __pycache__/
 # Quarto cache (freeze 缓存 _freeze/ 需要提交，此处仅忽略 .quarto 内部缓存)
 .quarto/
 
+# 草稿/待整理素材（本地保存，不推送到公开仓库，避免未定稿的照片被公开）
+inbox/
+
 # OS
 .DS_Store
 Thumbs.db

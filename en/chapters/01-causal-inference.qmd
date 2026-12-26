@@ -20,6 +20,13 @@ $$
 
 Under random assignment, the difference in means between treated and control is an unbiased estimator of the ATE. The examples below demonstrate this with simulated data.
 
+### Stata example
+
+```stata
+sysuse auto, clear
+regress price mpg weight
+```
+
 ### Python example
 
 ```{python}
@@ -36,13 +43,6 @@ y = d * y1 + (1 - d) * y0                       # observed outcome
 df = pd.DataFrame({"d": d, "y": y})
 ate = df[df.d == 1].y.mean() - df[df.d == 0].y.mean()
 print(f"Estimated ATE from difference in means ≈ {ate:.3f} (true value = 2.000)")
-```
-
-### Stata example
-
-```{stata}
-sysuse auto, clear
-regress price mpg weight
 ```
 
 ## Summary

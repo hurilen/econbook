@@ -223,8 +223,8 @@ window.Quarto = {
   <ul>
   <li><a href="#the-classic-22-did" id="toc-the-classic-22-did" class="nav-link active" data-scroll-target="#the-classic-22-did"><span class="header-section-number">4.1</span> The classic 2×2 DiD</a>
   <ul class="collapse">
-  <li><a href="#python-example" id="toc-python-example" class="nav-link" data-scroll-target="#python-example"><span class="header-section-number">4.1.1</span> Python example</a></li>
-  <li><a href="#stata-example" id="toc-stata-example" class="nav-link" data-scroll-target="#stata-example"><span class="header-section-number">4.1.2</span> Stata example</a></li>
+  <li><a href="#stata-example" id="toc-stata-example" class="nav-link" data-scroll-target="#stata-example"><span class="header-section-number">4.1.1</span> Stata example</a></li>
+  <li><a href="#python-example" id="toc-python-example" class="nav-link" data-scroll-target="#python-example"><span class="header-section-number">4.1.2</span> Python example</a></li>
   </ul></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">4.2</span> Summary</a></li>
   </ul>
@@ -260,43 +260,43 @@ window.Quarto = {
 <p><span class="math display">\[
 \hat{\tau}_{DiD} = \left(\bar{Y}_{T,1} - \bar{Y}_{T,0}\right) - \left(\bar{Y}_{C,1} - \bar{Y}_{C,0}\right)
 \]</span></p>
-<section id="python-example" class="level3" data-number="4.1.1">
-<h3 data-number="4.1.1" class="anchored" data-anchor-id="python-example"><span class="header-section-number">4.1.1</span> Python example</h3>
-<div id="a5e87c35" class="cell" data-execution_count="1">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>np.random.seed(<span class="dv">0</span>)</span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="dv">400</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> np.tile([<span class="dv">0</span>, <span class="dv">1</span>], n <span class="op">//</span> <span class="dv">2</span>)                    <span class="co"># period: 0 = pre, 1 = post</span></span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> np.repeat(np.arange(n <span class="op">//</span> <span class="dv">2</span>), <span class="dv">2</span>)            <span class="co"># unit id</span></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>treat <span class="op">=</span> (g <span class="op">&lt;</span> n <span class="op">//</span> <span class="dv">4</span>).astype(<span class="bu">int</span>)               <span class="co"># first quarter are treated</span></span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>post <span class="op">=</span> t                                       <span class="co"># treatment occurs only in period 1</span></span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="co"># True treatment effect = 2</span></span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> <span class="dv">5</span> <span class="op">+</span> <span class="dv">3</span><span class="op">*</span>t <span class="op">+</span> <span class="dv">1</span><span class="op">*</span>treat <span class="op">+</span> <span class="dv">2</span><span class="op">*</span>treat<span class="op">*</span>post <span class="op">+</span> np.random.normal(<span class="dv">0</span>, <span class="fl">0.5</span>, n)</span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.DataFrame({<span class="st">"g"</span>: g, <span class="st">"t"</span>: t, <span class="st">"treat"</span>: treat, <span class="st">"post"</span>: post, <span class="st">"y"</span>: y})</span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="co"># DiD estimator</span></span>
-<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>did <span class="op">=</span> (df[(df.treat<span class="op">==</span><span class="dv">1</span>)<span class="op">&amp;</span>(df.post<span class="op">==</span><span class="dv">1</span>)].y.mean() <span class="op">-</span> df[(df.treat<span class="op">==</span><span class="dv">1</span>)<span class="op">&amp;</span>(df.post<span class="op">==</span><span class="dv">0</span>)].y.mean()) <span class="op">\</span></span>
-<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>    <span class="op">-</span> (df[(df.treat<span class="op">==</span><span class="dv">0</span>)<span class="op">&amp;</span>(df.post<span class="op">==</span><span class="dv">1</span>)].y.mean() <span class="op">-</span> df[(df.treat<span class="op">==</span><span class="dv">0</span>)<span class="op">&amp;</span>(df.post<span class="op">==</span><span class="dv">0</span>)].y.mean())</span>
-<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"DiD estimator ≈ </span><span class="sc">{</span>did<span class="sc">:.3f}</span><span class="ss"> (true value = 2.000)"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<section id="stata-example" class="level3" data-number="4.1.1">
+<h3 data-number="4.1.1" class="anchored" data-anchor-id="stata-example"><span class="header-section-number">4.1.1</span> Stata example</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode stata code-with-copy"><code class="sourceCode stata"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">clear</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="kw">set</span> <span class="dv">seed</span> 0</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="kw">set</span> <span class="kw">obs</span> 400</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="kw">gen</span> t = <span class="fu">mod</span>(<span class="dt">_n</span>, 2)</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="kw">gen</span> g = <span class="fu">floor</span>((<span class="dt">_n</span>-1)/2)</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="kw">gen</span> treat = g &lt; 100</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="kw">gen</span> <span class="kw">post</span> = t</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="kw">gen</span> <span class="fu">y</span> = 5 + 3*t + 1*treat + 2*treat*<span class="kw">post</span> + rnormal(0, 0.5)</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="kw">regress</span> <span class="fu">y</span> treat##post</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="python-example" class="level3" data-number="4.1.2">
+<h3 data-number="4.1.2" class="anchored" data-anchor-id="python-example"><span class="header-section-number">4.1.2</span> Python example</h3>
+<div id="d0f07f44" class="cell" data-execution_count="1">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>np.random.seed(<span class="dv">0</span>)</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="dv">400</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> np.tile([<span class="dv">0</span>, <span class="dv">1</span>], n <span class="op">//</span> <span class="dv">2</span>)                    <span class="co"># period: 0 = pre, 1 = post</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> np.repeat(np.arange(n <span class="op">//</span> <span class="dv">2</span>), <span class="dv">2</span>)            <span class="co"># unit id</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>treat <span class="op">=</span> (g <span class="op">&lt;</span> n <span class="op">//</span> <span class="dv">4</span>).astype(<span class="bu">int</span>)               <span class="co"># first quarter are treated</span></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>post <span class="op">=</span> t                                       <span class="co"># treatment occurs only in period 1</span></span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="co"># True treatment effect = 2</span></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> <span class="dv">5</span> <span class="op">+</span> <span class="dv">3</span><span class="op">*</span>t <span class="op">+</span> <span class="dv">1</span><span class="op">*</span>treat <span class="op">+</span> <span class="dv">2</span><span class="op">*</span>treat<span class="op">*</span>post <span class="op">+</span> np.random.normal(<span class="dv">0</span>, <span class="fl">0.5</span>, n)</span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.DataFrame({<span class="st">"g"</span>: g, <span class="st">"t"</span>: t, <span class="st">"treat"</span>: treat, <span class="st">"post"</span>: post, <span class="st">"y"</span>: y})</span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a><span class="co"># DiD estimator</span></span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a>did <span class="op">=</span> (df[(df.treat<span class="op">==</span><span class="dv">1</span>)<span class="op">&amp;</span>(df.post<span class="op">==</span><span class="dv">1</span>)].y.mean() <span class="op">-</span> df[(df.treat<span class="op">==</span><span class="dv">1</span>)<span class="op">&amp;</span>(df.post<span class="op">==</span><span class="dv">0</span>)].y.mean()) <span class="op">\</span></span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a>    <span class="op">-</span> (df[(df.treat<span class="op">==</span><span class="dv">0</span>)<span class="op">&amp;</span>(df.post<span class="op">==</span><span class="dv">1</span>)].y.mean() <span class="op">-</span> df[(df.treat<span class="op">==</span><span class="dv">0</span>)<span class="op">&amp;</span>(df.post<span class="op">==</span><span class="dv">0</span>)].y.mean())</span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"DiD estimator ≈ </span><span class="sc">{</span>did<span class="sc">:.3f}</span><span class="ss"> (true value = 2.000)"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>DiD estimator ≈ 2.057 (true value = 2.000)</code></pre>
 </div>
 </div>
-</section>
-<section id="stata-example" class="level3" data-number="4.1.2">
-<h3 data-number="4.1.2" class="anchored" data-anchor-id="stata-example"><span class="header-section-number">4.1.2</span> Stata example</h3>
-<pre class="{stata}"><code>clear
-set seed 0
-set obs 400
-gen t = mod(_n, 2)
-gen g = floor((_n-1)/2)
-gen treat = g &lt; 100
-gen post = t
-gen y = 5 + 3*t + 1*treat + 2*treat*post + rnormal(0, 0.5)
-regress y treat##post</code></pre>
 </section>
 </section>
 <section id="summary" class="level2" data-number="4.2">
@@ -864,46 +864,46 @@ regress y treat##post</code></pre>
 <span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>\hat{\tau}_{DiD} = \left(\bar{Y}_{T,1} - \bar{Y}_{T,0}\right) - \left(\bar{Y}_{C,1} - \bar{Y}_{C,0}\right)</span>
 <span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>$$</span>
 <span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a><span class="fu">### Python example</span></span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a><span class="fu">### Stata example</span></span>
 <span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a><span class="in">```{python}</span></span>
-<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
-<span id="cb4-24"><a href="#cb4-24" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-25"><a href="#cb4-25" aria-hidden="true" tabindex="-1"></a>np.random.seed(<span class="dv">0</span>)</span>
-<span id="cb4-26"><a href="#cb4-26" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="dv">400</span></span>
-<span id="cb4-27"><a href="#cb4-27" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> np.tile([<span class="dv">0</span>, <span class="dv">1</span>], n <span class="op">//</span> <span class="dv">2</span>)                    <span class="co"># period: 0 = pre, 1 = post</span></span>
-<span id="cb4-28"><a href="#cb4-28" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> np.repeat(np.arange(n <span class="op">//</span> <span class="dv">2</span>), <span class="dv">2</span>)            <span class="co"># unit id</span></span>
-<span id="cb4-29"><a href="#cb4-29" aria-hidden="true" tabindex="-1"></a>treat <span class="op">=</span> (g <span class="op">&lt;</span> n <span class="op">//</span> <span class="dv">4</span>).astype(<span class="bu">int</span>)               <span class="co"># first quarter are treated</span></span>
-<span id="cb4-30"><a href="#cb4-30" aria-hidden="true" tabindex="-1"></a>post <span class="op">=</span> t                                       <span class="co"># treatment occurs only in period 1</span></span>
-<span id="cb4-31"><a href="#cb4-31" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-32"><a href="#cb4-32" aria-hidden="true" tabindex="-1"></a><span class="co"># True treatment effect = 2</span></span>
-<span id="cb4-33"><a href="#cb4-33" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> <span class="dv">5</span> <span class="op">+</span> <span class="dv">3</span><span class="op">*</span>t <span class="op">+</span> <span class="dv">1</span><span class="op">*</span>treat <span class="op">+</span> <span class="dv">2</span><span class="op">*</span>treat<span class="op">*</span>post <span class="op">+</span> np.random.normal(<span class="dv">0</span>, <span class="fl">0.5</span>, n)</span>
-<span id="cb4-34"><a href="#cb4-34" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.DataFrame({<span class="st">"g"</span>: g, <span class="st">"t"</span>: t, <span class="st">"treat"</span>: treat, <span class="st">"post"</span>: post, <span class="st">"y"</span>: y})</span>
-<span id="cb4-35"><a href="#cb4-35" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-36"><a href="#cb4-36" aria-hidden="true" tabindex="-1"></a><span class="co"># DiD estimator</span></span>
-<span id="cb4-37"><a href="#cb4-37" aria-hidden="true" tabindex="-1"></a>did <span class="op">=</span> (df[(df.treat<span class="op">==</span><span class="dv">1</span>)<span class="op">&amp;</span>(df.post<span class="op">==</span><span class="dv">1</span>)].y.mean() <span class="op">-</span> df[(df.treat<span class="op">==</span><span class="dv">1</span>)<span class="op">&amp;</span>(df.post<span class="op">==</span><span class="dv">0</span>)].y.mean()) <span class="op">\</span></span>
-<span id="cb4-38"><a href="#cb4-38" aria-hidden="true" tabindex="-1"></a>    <span class="op">-</span> (df[(df.treat<span class="op">==</span><span class="dv">0</span>)<span class="op">&amp;</span>(df.post<span class="op">==</span><span class="dv">1</span>)].y.mean() <span class="op">-</span> df[(df.treat<span class="op">==</span><span class="dv">0</span>)<span class="op">&amp;</span>(df.post<span class="op">==</span><span class="dv">0</span>)].y.mean())</span>
-<span id="cb4-39"><a href="#cb4-39" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"DiD estimator ≈ </span><span class="sc">{</span>did<span class="sc">:.3f}</span><span class="ss"> (true value = 2.000)"</span>)</span>
-<span id="cb4-40"><a href="#cb4-40" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb4-41"><a href="#cb4-41" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-42"><a href="#cb4-42" aria-hidden="true" tabindex="-1"></a><span class="fu">### Stata example</span></span>
-<span id="cb4-43"><a href="#cb4-43" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-46"><a href="#cb4-46" aria-hidden="true" tabindex="-1"></a><span class="in">```{stata}</span></span>
-<span id="cb4-47"><a href="#cb4-47" aria-hidden="true" tabindex="-1"></a><span class="in">clear</span></span>
-<span id="cb4-48"><a href="#cb4-48" aria-hidden="true" tabindex="-1"></a><span class="in">set seed 0</span></span>
-<span id="cb4-49"><a href="#cb4-49" aria-hidden="true" tabindex="-1"></a><span class="in">set obs 400</span></span>
-<span id="cb4-50"><a href="#cb4-50" aria-hidden="true" tabindex="-1"></a><span class="in">gen t = mod(_n, 2)</span></span>
-<span id="cb4-51"><a href="#cb4-51" aria-hidden="true" tabindex="-1"></a><span class="in">gen g = floor((_n-1)/2)</span></span>
-<span id="cb4-52"><a href="#cb4-52" aria-hidden="true" tabindex="-1"></a><span class="in">gen treat = g &lt; 100</span></span>
-<span id="cb4-53"><a href="#cb4-53" aria-hidden="true" tabindex="-1"></a><span class="in">gen post = t</span></span>
-<span id="cb4-54"><a href="#cb4-54" aria-hidden="true" tabindex="-1"></a><span class="in">gen y = 5 + 3*t + 1*treat + 2*treat*post + rnormal(0, 0.5)</span></span>
-<span id="cb4-55"><a href="#cb4-55" aria-hidden="true" tabindex="-1"></a><span class="in">regress y treat##post</span></span>
-<span id="cb4-56"><a href="#cb4-56" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a><span class="in">```stata</span></span>
+<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a><span class="in">clear</span></span>
+<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a><span class="in">set seed 0</span></span>
+<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a><span class="in">set obs 400</span></span>
+<span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a><span class="in">gen t = mod(_n, 2)</span></span>
+<span id="cb4-24"><a href="#cb4-24" aria-hidden="true" tabindex="-1"></a><span class="in">gen g = floor((_n-1)/2)</span></span>
+<span id="cb4-25"><a href="#cb4-25" aria-hidden="true" tabindex="-1"></a><span class="in">gen treat = g &lt; 100</span></span>
+<span id="cb4-26"><a href="#cb4-26" aria-hidden="true" tabindex="-1"></a><span class="in">gen post = t</span></span>
+<span id="cb4-27"><a href="#cb4-27" aria-hidden="true" tabindex="-1"></a><span class="in">gen y = 5 + 3*t + 1*treat + 2*treat*post + rnormal(0, 0.5)</span></span>
+<span id="cb4-28"><a href="#cb4-28" aria-hidden="true" tabindex="-1"></a><span class="in">regress y treat##post</span></span>
+<span id="cb4-29"><a href="#cb4-29" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb4-30"><a href="#cb4-30" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-31"><a href="#cb4-31" aria-hidden="true" tabindex="-1"></a><span class="fu">### Python example</span></span>
+<span id="cb4-32"><a href="#cb4-32" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-35"><a href="#cb4-35" aria-hidden="true" tabindex="-1"></a><span class="in">```{python}</span></span>
+<span id="cb4-36"><a href="#cb4-36" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb4-37"><a href="#cb4-37" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb4-38"><a href="#cb4-38" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-39"><a href="#cb4-39" aria-hidden="true" tabindex="-1"></a>np.random.seed(<span class="dv">0</span>)</span>
+<span id="cb4-40"><a href="#cb4-40" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="dv">400</span></span>
+<span id="cb4-41"><a href="#cb4-41" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> np.tile([<span class="dv">0</span>, <span class="dv">1</span>], n <span class="op">//</span> <span class="dv">2</span>)                    <span class="co"># period: 0 = pre, 1 = post</span></span>
+<span id="cb4-42"><a href="#cb4-42" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> np.repeat(np.arange(n <span class="op">//</span> <span class="dv">2</span>), <span class="dv">2</span>)            <span class="co"># unit id</span></span>
+<span id="cb4-43"><a href="#cb4-43" aria-hidden="true" tabindex="-1"></a>treat <span class="op">=</span> (g <span class="op">&lt;</span> n <span class="op">//</span> <span class="dv">4</span>).astype(<span class="bu">int</span>)               <span class="co"># first quarter are treated</span></span>
+<span id="cb4-44"><a href="#cb4-44" aria-hidden="true" tabindex="-1"></a>post <span class="op">=</span> t                                       <span class="co"># treatment occurs only in period 1</span></span>
+<span id="cb4-45"><a href="#cb4-45" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-46"><a href="#cb4-46" aria-hidden="true" tabindex="-1"></a><span class="co"># True treatment effect = 2</span></span>
+<span id="cb4-47"><a href="#cb4-47" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> <span class="dv">5</span> <span class="op">+</span> <span class="dv">3</span><span class="op">*</span>t <span class="op">+</span> <span class="dv">1</span><span class="op">*</span>treat <span class="op">+</span> <span class="dv">2</span><span class="op">*</span>treat<span class="op">*</span>post <span class="op">+</span> np.random.normal(<span class="dv">0</span>, <span class="fl">0.5</span>, n)</span>
+<span id="cb4-48"><a href="#cb4-48" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.DataFrame({<span class="st">"g"</span>: g, <span class="st">"t"</span>: t, <span class="st">"treat"</span>: treat, <span class="st">"post"</span>: post, <span class="st">"y"</span>: y})</span>
+<span id="cb4-49"><a href="#cb4-49" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-50"><a href="#cb4-50" aria-hidden="true" tabindex="-1"></a><span class="co"># DiD estimator</span></span>
+<span id="cb4-51"><a href="#cb4-51" aria-hidden="true" tabindex="-1"></a>did <span class="op">=</span> (df[(df.treat<span class="op">==</span><span class="dv">1</span>)<span class="op">&amp;</span>(df.post<span class="op">==</span><span class="dv">1</span>)].y.mean() <span class="op">-</span> df[(df.treat<span class="op">==</span><span class="dv">1</span>)<span class="op">&amp;</span>(df.post<span class="op">==</span><span class="dv">0</span>)].y.mean()) <span class="op">\</span></span>
+<span id="cb4-52"><a href="#cb4-52" aria-hidden="true" tabindex="-1"></a>    <span class="op">-</span> (df[(df.treat<span class="op">==</span><span class="dv">0</span>)<span class="op">&amp;</span>(df.post<span class="op">==</span><span class="dv">1</span>)].y.mean() <span class="op">-</span> df[(df.treat<span class="op">==</span><span class="dv">0</span>)<span class="op">&amp;</span>(df.post<span class="op">==</span><span class="dv">0</span>)].y.mean())</span>
+<span id="cb4-53"><a href="#cb4-53" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"DiD estimator ≈ </span><span class="sc">{</span>did<span class="sc">:.3f}</span><span class="ss"> (true value = 2.000)"</span>)</span>
+<span id="cb4-54"><a href="#cb4-54" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb4-55"><a href="#cb4-55" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-56"><a href="#cb4-56" aria-hidden="true" tabindex="-1"></a><span class="fu">## Summary</span></span>
 <span id="cb4-57"><a href="#cb4-57" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-58"><a href="#cb4-58" aria-hidden="true" tabindex="-1"></a><span class="fu">## Summary</span></span>
-<span id="cb4-59"><a href="#cb4-59" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-60"><a href="#cb4-60" aria-hidden="true" tabindex="-1"></a>The DiD estimator is the coefficient on the interaction term <span class="in">`treat × post`</span> in a regression. Parallel trends is the critical assumption; later chapters cover event-study plots and modern extensions with staggered adoption.</span>
+<span id="cb4-58"><a href="#cb4-58" aria-hidden="true" tabindex="-1"></a>The DiD estimator is the coefficient on the interaction term <span class="in">`treat × post`</span> in a regression. Parallel trends is the critical assumption; later chapters cover event-study plots and modern extensions with staggered adoption.</span>
 </code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->

@@ -14,6 +14,20 @@ $$
 \hat{\tau}_{DiD} = \left(\bar{Y}_{T,1} - \bar{Y}_{T,0}\right) - \left(\bar{Y}_{C,1} - \bar{Y}_{C,0}\right)
 $$
 
+### Stata 示例
+
+```stata
+clear
+set seed 0
+set obs 400
+gen t = mod(_n, 2)
+gen g = floor((_n-1)/2)
+gen treat = g < 100
+gen post = t
+gen y = 5 + 3*t + 1*treat + 2*treat*post + rnormal(0, 0.5)
+regress y treat##post
+```
+
 ### Python 示例
 
 ```{python}
@@ -35,20 +49,6 @@ df = pd.DataFrame({"g": g, "t": t, "treat": treat, "post": post, "y": y})
 did = (df[(df.treat==1)&(df.post==1)].y.mean() - df[(df.treat==1)&(df.post==0)].y.mean()) \
     - (df[(df.treat==0)&(df.post==1)].y.mean() - df[(df.treat==0)&(df.post==0)].y.mean())
 print(f"DiD 估计量 ≈ {did:.3f}（真实值 = 2.000）")
-```
-
-### Stata 示例
-
-```{stata}
-clear
-set seed 0
-set obs 400
-gen t = mod(_n, 2)
-gen g = floor((_n-1)/2)
-gen treat = g < 100
-gen post = t
-gen y = 5 + 3*t + 1*treat + 2*treat*post + rnormal(0, 0.5)
-regress y treat##post
 ```
 
 ## 小结

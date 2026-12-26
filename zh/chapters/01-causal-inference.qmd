@@ -20,6 +20,13 @@ $$
 
 在随机分配下，处理组与对照组的均值差异是 ATE 的无偏估计。下面用模拟数据演示。
 
+### Stata 示例
+
+```stata
+sysuse auto, clear
+regress price mpg weight
+```
+
 ### Python 示例
 
 ```{python}
@@ -36,13 +43,6 @@ y = d * y1 + (1 - d) * y0                       # 观察到的结果
 df = pd.DataFrame({"d": d, "y": y})
 ate = df[df.d == 1].y.mean() - df[df.d == 0].y.mean()
 print(f"随机分配下，均值差异估计的 ATE ≈ {ate:.3f}（真实值 = 2.000）")
-```
-
-### Stata 示例
-
-```{stata}
-sysuse auto, clear
-regress price mpg weight
 ```
 
 ## 小结
