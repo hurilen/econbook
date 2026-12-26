@@ -58,7 +58,7 @@ body::before {
   height: 240px;
   background: url("../images/avatar.jpg") center/cover no-repeat;
   border-radius: 50%;
-  z-index: 400;
+  z-index: 0;
   pointer-events: none;
 }
 
