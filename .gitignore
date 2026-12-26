@@ -9,6 +9,9 @@ __pycache__/
 # 草稿/待整理素材（本地保存，不推送到公开仓库，避免未定稿的照片被公开）
 inbox/
 
+# 用户一次性放置的原始头像（已复制到 images/avatar.jpg，原文件可删除）
+头像.jpg
+
 # OS
 .DS_Store
 Thumbs.db

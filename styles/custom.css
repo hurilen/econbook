@@ -1,5 +1,13 @@
-/* 极简学术风格：正文衬线、行距略宽、代码等宽 */
+/* ===== 头像主题色：暗红 crimson #8D1919 ===== */
 :root {
+  --bs-primary: #8D1919;
+  --bs-primary-rgb: 141, 25, 25;
+  --bs-link-color: #8D1919;
+  --bs-link-color-rgb: 141, 25, 25;
+  --bs-link-hover-color: #6E1212;
+  --bs-link-hover-color-rgb: 110, 18, 18;
+
+  /* 极简学术风格：正文衬线、行距略宽、代码等宽 */
   --bs-body-font-family: Georgia, "Noto Serif SC", "Songti SC", "SimSun", "Times New Roman", serif;
   --bs-body-font-size: 1.05rem;
   --bs-body-line-height: 1.7;
@@ -12,4 +20,38 @@ pre, code, .cell-code, .sourceCode {
 /* 代码块略微圆角、留白，保持干净 */
 div.sourceCode {
   border-radius: 6px;
+}
+
+/* ===== 暗红主题装饰 ===== */
+
+/* 正文链接 */
+a {
+  color: #8D1919;
+}
+a:hover {
+  color: #6E1212;
+}
+
+/* 侧边栏书名标题 */
+.sidebar-title {
+  color: #8D1919;
+}
+
+/* 侧边栏当前激活的章节 */
+.sidebar-item-text.sidebar-link.active {
+  color: #8D1919;
+  font-weight: 600;
+}
+
+/* 侧边栏 logo 圆形显示 */
+.sidebar-header img {
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  object-fit: cover;
+}
+
+/* 侧边栏顶部暗红细线，呼应头像 */
+.sidebar-header {
+  border-bottom: 2px solid #8D1919;
 }

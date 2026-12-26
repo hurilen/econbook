@@ -17,6 +17,13 @@ mkdir -p "D:/temp"
 
 cd "$(dirname "$0")"
 
+# 同步设计资源到各语言目录（Quarto 只复制项目目录内的文件）
+mkdir -p zh/styles en/styles zh/images en/images
+cp styles/custom.css zh/styles/custom.css
+cp styles/custom.css en/styles/custom.css
+cp images/avatar.jpg zh/images/avatar.jpg
+cp images/avatar.jpg en/images/avatar.jpg
+
 echo "==> 渲染中文站 (docs/zh)"
 (cd zh && "$QUARTO" render)
 

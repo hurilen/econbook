@@ -19,11 +19,14 @@ book:
     - chapters/01-causal-inference.qmd
     - chapters/02-did.qmd
     - references.qmd
+  sidebar:
+    logo: images/avatar.jpg
+    logo-alt: "avatar"
 
 format:
   html:
     theme: cosmo
-    css: ../styles/custom.css
+    css: styles/custom.css
     code-fold: false
     code-copy: true
     code-tools: true
