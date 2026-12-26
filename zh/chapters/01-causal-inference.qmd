@@ -1,0 +1,50 @@
+---
+title: "因果推断基础"
+---
+
+**[中文](../../index.html) | [English](../../en/chapters/01-causal-inference.html)**
+
+## 潜在结果框架
+
+因果推断的核心是**潜在结果框架**（potential outcomes framework）。对个体 $i$，记处理变量为 $D_i \in \{0,1\}$，潜在结果 $Y_i(1)$ 与 $Y_i(0)$ 分别表示「接受处理」与「未接受处理」时会出现的结果。我们只能观察到其中一个：
+
+$$
+Y_i = D_i \cdot Y_i(1) + (1 - D_i) \cdot Y_i(0)
+$$
+
+个体处理效应为 $\tau_i = Y_i(1) - Y_i(0)$。由于反事实缺失，我们通常关注**平均处理效应**（ATE）：
+
+$$
+\tau = \mathbb{E}[Y(1) - Y(0)]
+$$
+
+在随机分配下，处理组与对照组的均值差异是 ATE 的无偏估计。下面用模拟数据演示。
+
+### Python 示例
+
+```{python}
+import numpy as np
+import pandas as pd
+
+np.random.seed(123)
+n = 1000
+d = np.random.binomial(1, 0.5, n)               # 随机分配处理
+y0 = 1 + np.random.normal(0, 1, n)              # 潜在结果 Y(0)
+y1 = 3 + np.random.normal(0, 1, n)              # 潜在结果 Y(1)，真实 ATE = 2
+y = d * y1 + (1 - d) * y0                       # 观察到的结果
+
+df = pd.DataFrame({"d": d, "y": y})
+ate = df[df.d == 1].y.mean() - df[df.d == 0].y.mean()
+print(f"随机分配下，均值差异估计的 ATE ≈ {ate:.3f}（真实值 = 2.000）")
+```
+
+### Stata 示例
+
+```{stata}
+sysuse auto, clear
+regress price mpg weight
+```
+
+## 小结
+
+随机分配使得 $D_i$ 与潜在结果独立，从而可以用简单的均值差异识别 ATE。当处理非随机时，需要依赖条件独立假设（CIA）或工具变量等方法，这些将在后续章节展开。

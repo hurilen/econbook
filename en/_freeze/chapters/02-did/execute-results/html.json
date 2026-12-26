@@ -1,0 +1,12 @@
+{
+  "hash": "3065a3bf78e8ace468c8e5cc0ef51df7",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"Difference-in-Differences (DiD)\"\n---\n\n**[English](../../index.html) | [中文](../../zh/chapters/02-did.html)**\n\n## The classic 2×2 DiD\n\nWhen treatment turns on at a point in time for a subset of units, **Difference-in-Differences** (DiD) identifies the treatment effect by comparing the pre-post change of the treated group with that of the control group. The key identifying assumption is **parallel trends**: absent treatment, the two groups would have followed the same trend.\n\nThe DiD estimator is:\n\n$$\n\\hat{\\tau}_{DiD} = \\left(\\bar{Y}_{T,1} - \\bar{Y}_{T,0}\\right) - \\left(\\bar{Y}_{C,1} - \\bar{Y}_{C,0}\\right)\n$$\n\n### Python example\n\n::: {#a5e87c35 .cell execution_count=1}\n``` {.python .cell-code}\nimport numpy as np\nimport pandas as pd\n\nnp.random.seed(0)\nn = 400\nt = np.tile([0, 1], n // 2)                    # period: 0 = pre, 1 = post\ng = np.repeat(np.arange(n // 2), 2)            # unit id\ntreat = (g < n // 4).astype(int)               # first quarter are treated\npost = t                                       # treatment occurs only in period 1\n\n# True treatment effect = 2\ny = 5 + 3*t + 1*treat + 2*treat*post + np.random.normal(0, 0.5, n)\ndf = pd.DataFrame({\"g\": g, \"t\": t, \"treat\": treat, \"post\": post, \"y\": y})\n\n# DiD estimator\ndid = (df[(df.treat==1)&(df.post==1)].y.mean() - df[(df.treat==1)&(df.post==0)].y.mean()) \\\n    - (df[(df.treat==0)&(df.post==1)].y.mean() - df[(df.treat==0)&(df.post==0)].y.mean())\nprint(f\"DiD estimator ≈ {did:.3f} (true value = 2.000)\")\n```\n\n::: {.cell-output .cell-output-stdout}\n```\nDiD estimator ≈ 2.057 (true value = 2.000)\n```\n:::\n:::\n\n\n### Stata example\n\n```{stata}\nclear\nset seed 0\nset obs 400\ngen t = mod(_n, 2)\ngen g = floor((_n-1)/2)\ngen treat = g < 100\ngen post = t\ngen y = 5 + 3*t + 1*treat + 2*treat*post + rnormal(0, 0.5)\nregress y treat##post\n```\n\n## Summary\n\nThe DiD estimator is the coefficient on the interaction term `treat × post` in a regression. Parallel trends is the critical assumption; later chapters cover event-study plots and modern extensions with staggered adoption.\n\n",
+    "supporting": [
+      "02-did_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

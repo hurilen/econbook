@@ -1,0 +1,16 @@
+---
+title: "References & Acknowledgements"
+---
+
+**[English](references.html) | [中文](../zh/references.html)**
+
+## References
+
+- [The Effect](https://theeffectbook.net) — Nick Huntington-Klein
+- [Causal Inference: The Mixtape](https://mixtape.scunning.com) — Scott Cunningham
+- [Difference-in-Differences (DiD)](https://asjadnaqvi.github.io/DiD/) — Asjad Naqvi
+- [python-causality-handbook-zh](https://github.com/Wenzhe-Huang/python-causality-handbook-zh) — Wenzhe Huang
+
+## Acknowledgements
+
+Built with [Quarto](https://quarto.org) and hosted on GitHub Pages.

@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Quarto cache (freeze 缓存 _freeze/ 需要提交，此处仅忽略 .quarto 内部缓存)
+.quarto/
+
+# OS
+.DS_Store
+Thumbs.db

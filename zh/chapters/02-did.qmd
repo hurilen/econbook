@@ -1,0 +1,56 @@
+---
+title: "双重差分（DiD）"
+---
+
+**[中文](../../index.html) | [English](../../en/chapters/02-did.html)**
+
+## 经典 2×2 DiD
+
+当处理在某一时点对一部分个体生效时，**双重差分**（Difference-in-Differences, DiD）通过比较处理组与对照组在前后两期的变化来识别处理效应。核心识别假设是**平行趋势**（parallel trends）：若没有处理，两组的结果会以相同趋势变化。
+
+DiD 估计量可写为：
+
+$$
+\hat{\tau}_{DiD} = \left(\bar{Y}_{T,1} - \bar{Y}_{T,0}\right) - \left(\bar{Y}_{C,1} - \bar{Y}_{C,0}\right)
+$$
+
+### Python 示例
+
+```{python}
+import numpy as np
+import pandas as pd
+
+np.random.seed(0)
+n = 400
+t = np.tile([0, 1], n // 2)                    # 时期：0 = 处理前，1 = 处理后
+g = np.repeat(np.arange(n // 2), 2)            # 个体编号
+treat = (g < n // 4).astype(int)               # 前 1/4 个体为处理组
+post = t                                       # 处理仅在第 1 期发生
+
+# 真实处理效应 = 2
+y = 5 + 3*t + 1*treat + 2*treat*post + np.random.normal(0, 0.5, n)
+df = pd.DataFrame({"g": g, "t": t, "treat": treat, "post": post, "y": y})
+
+# DiD 估计量
+did = (df[(df.treat==1)&(df.post==1)].y.mean() - df[(df.treat==1)&(df.post==0)].y.mean()) \
+    - (df[(df.treat==0)&(df.post==1)].y.mean() - df[(df.treat==0)&(df.post==0)].y.mean())
+print(f"DiD 估计量 ≈ {did:.3f}（真实值 = 2.000）")
+```
+
+### Stata 示例
+
+```{stata}
+clear
+set seed 0
+set obs 400
+gen t = mod(_n, 2)
+gen g = floor((_n-1)/2)
+gen treat = g < 100
+gen post = t
+gen y = 5 + 3*t + 1*treat + 2*treat*post + rnormal(0, 0.5)
+regress y treat##post
+```
+
+## 小结
+
+DiD 估计量就是回归中交互项 `treat × post` 的系数。平行趋势假设是 DiD 有效性的关键，后续章节会讨论事件研究图（event study）与交叠处理等现代扩展。

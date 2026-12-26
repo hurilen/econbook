@@ -1,0 +1,33 @@
+project:
+  type: book
+  output-dir: ../docs/zh
+
+lang: zh
+
+execute:
+  freeze: auto
+
+book:
+  title: "面向经济学研究者的知识手册"
+  subtitle: "因果推断与计量经济学方法"
+  author: "作者姓名"
+  date: "2026-12-27"
+  description: "面向经济学研究者的因果推断与计量经济学知识网站，含 Python 与 Stata 可运行代码示例。"
+  chapters:
+    - index.qmd
+    - about.qmd
+    - chapters/01-causal-inference.qmd
+    - chapters/02-did.qmd
+    - references.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: ../styles/custom.css
+    code-fold: false
+    code-copy: true
+    code-tools: true
+    toc: true
+    toc-depth: 3
+    fig-align: center
+    smooth-scroll: true

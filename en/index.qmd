@@ -1,0 +1,19 @@
+---
+title: "Preface"
+---
+
+**[English](index.html) | [中文](../zh/index.html)**
+
+Welcome to this handbook — a knowledge site for economics researchers, focused on **causal inference** and modern **econometric methods**. Built with [Quarto](https://quarto.org), every chapter provides both **Python** and **Stata** implementations. The code blocks are actually executed at render time and show real output, so you can copy them and reproduce the results locally.
+
+## How to use this site
+
+- Use the sidebar to navigate chapters in order, or jump directly to a topic.
+- Each code block has a copy button for one-click copying to your local environment.
+- Use the language link at the top of every page to switch between English and Chinese.
+
+## Overview
+
+1. **About the author** — biography and academic CV
+2. **Causal inference basics** — the potential outcomes framework and identification
+3. **Difference-in-Differences (DiD)** — the classic 2×2 DiD and its extensions

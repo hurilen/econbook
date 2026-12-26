@@ -1,0 +1,12 @@
+{
+  "hash": "66a403d002fba8ebace2505f124939c0",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"双重差分（DiD）\"\n---\n\n**[中文](../../index.html) | [English](../../en/chapters/02-did.html)**\n\n## 经典 2×2 DiD\n\n当处理在某一时点对一部分个体生效时，**双重差分**（Difference-in-Differences, DiD）通过比较处理组与对照组在前后两期的变化来识别处理效应。核心识别假设是**平行趋势**（parallel trends）：若没有处理，两组的结果会以相同趋势变化。\n\nDiD 估计量可写为：\n\n$$\n\\hat{\\tau}_{DiD} = \\left(\\bar{Y}_{T,1} - \\bar{Y}_{T,0}\\right) - \\left(\\bar{Y}_{C,1} - \\bar{Y}_{C,0}\\right)\n$$\n\n### Python 示例\n\n::: {#0257c68b .cell execution_count=1}\n``` {.python .cell-code}\nimport numpy as np\nimport pandas as pd\n\nnp.random.seed(0)\nn = 400\nt = np.tile([0, 1], n // 2)                    # 时期：0 = 处理前，1 = 处理后\ng = np.repeat(np.arange(n // 2), 2)            # 个体编号\ntreat = (g < n // 4).astype(int)               # 前 1/4 个体为处理组\npost = t                                       # 处理仅在第 1 期发生\n\n# 真实处理效应 = 2\ny = 5 + 3*t + 1*treat + 2*treat*post + np.random.normal(0, 0.5, n)\ndf = pd.DataFrame({\"g\": g, \"t\": t, \"treat\": treat, \"post\": post, \"y\": y})\n\n# DiD 估计量\ndid = (df[(df.treat==1)&(df.post==1)].y.mean() - df[(df.treat==1)&(df.post==0)].y.mean()) \\\n    - (df[(df.treat==0)&(df.post==1)].y.mean() - df[(df.treat==0)&(df.post==0)].y.mean())\nprint(f\"DiD 估计量 ≈ {did:.3f}（真实值 = 2.000）\")\n```\n\n::: {.cell-output .cell-output-stdout}\n```\nDiD 估计量 ≈ 2.057（真实值 = 2.000）\n```\n:::\n:::\n\n\n### Stata 示例\n\n```{stata}\nclear\nset seed 0\nset obs 400\ngen t = mod(_n, 2)\ngen g = floor((_n-1)/2)\ngen treat = g < 100\ngen post = t\ngen y = 5 + 3*t + 1*treat + 2*treat*post + rnormal(0, 0.5)\nregress y treat##post\n```\n\n## 小结\n\nDiD 估计量就是回归中交互项 `treat × post` 的系数。平行趋势假设是 DiD 有效性的关键，后续章节会讨论事件研究图（event study）与交叠处理等现代扩展。\n\n",
+    "supporting": [
+      "02-did_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

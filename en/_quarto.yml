@@ -1,0 +1,33 @@
+project:
+  type: book
+  output-dir: ../docs/en
+
+lang: en
+
+execute:
+  freeze: auto
+
+book:
+  title: "A Handbook for Economics Researchers"
+  subtitle: "Causal Inference and Econometric Methods"
+  author: "Author Name"
+  date: "2026-12-27"
+  description: "A knowledge site on causal inference and econometrics for economics researchers, with runnable Python and Stata examples."
+  chapters:
+    - index.qmd
+    - about.qmd
+    - chapters/01-causal-inference.qmd
+    - chapters/02-did.qmd
+    - references.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: ../styles/custom.css
+    code-fold: false
+    code-copy: true
+    code-tools: true
+    toc: true
+    toc-depth: 3
+    fig-align: center
+    smooth-scroll: true

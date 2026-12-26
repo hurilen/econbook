@@ -1,0 +1,15 @@
+/* 极简学术风格：正文衬线、行距略宽、代码等宽 */
+:root {
+  --bs-body-font-family: Georgia, "Noto Serif SC", "Songti SC", "SimSun", "Times New Roman", serif;
+  --bs-body-font-size: 1.05rem;
+  --bs-body-line-height: 1.7;
+}
+
+pre, code, .cell-code, .sourceCode {
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+/* 代码块略微圆角、留白，保持干净 */
+div.sourceCode {
+  border-radius: 6px;
+}

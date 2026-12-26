@@ -1,0 +1,16 @@
+---
+title: "参考与致谢"
+---
+
+**[中文](references.html) | [English](../en/references.html)**
+
+## 参考资源
+
+- [The Effect](https://theeffectbook.net) — Nick Huntington-Klein
+- [Causal Inference: The Mixtape](https://mixtape.scunning.com) — Scott Cunningham
+- [Difference-in-Differences (DiD)](https://asjadnaqvi.github.io/DiD/) — Asjad Naqvi
+- [python-causality-handbook-zh](https://github.com/Wenzhe-Huang/python-causality-handbook-zh) — Wenzhe Huang
+
+## 致谢
+
+本站由 [Quarto](https://quarto.org) 构建，托管于 GitHub Pages。

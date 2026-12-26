@@ -1,0 +1,50 @@
+---
+title: "Causal Inference Basics"
+---
+
+**[English](../../index.html) | [中文](../../zh/chapters/01-causal-inference.html)**
+
+## The potential outcomes framework
+
+At the heart of causal inference is the **potential outcomes framework**. For individual $i$, let $D_i \in \{0,1\}$ denote treatment, and let $Y_i(1)$ and $Y_i(0)$ be the outcomes under treatment and control. Only one is observed:
+
+$$
+Y_i = D_i \cdot Y_i(1) + (1 - D_i) \cdot Y_i(0)
+$$
+
+The individual treatment effect is $\tau_i = Y_i(1) - Y_i(0)$. Because the counterfactual is missing, we typically target the **average treatment effect** (ATE):
+
+$$
+\tau = \mathbb{E}[Y(1) - Y(0)]
+$$
+
+Under random assignment, the difference in means between treated and control is an unbiased estimator of the ATE. The examples below demonstrate this with simulated data.
+
+### Python example
+
+```{python}
+import numpy as np
+import pandas as pd
+
+np.random.seed(123)
+n = 1000
+d = np.random.binomial(1, 0.5, n)               # random assignment
+y0 = 1 + np.random.normal(0, 1, n)              # potential outcome Y(0)
+y1 = 3 + np.random.normal(0, 1, n)              # potential outcome Y(1), true ATE = 2
+y = d * y1 + (1 - d) * y0                       # observed outcome
+
+df = pd.DataFrame({"d": d, "y": y})
+ate = df[df.d == 1].y.mean() - df[df.d == 0].y.mean()
+print(f"Estimated ATE from difference in means ≈ {ate:.3f} (true value = 2.000)")
+```
+
+### Stata example
+
+```{stata}
+sysuse auto, clear
+regress price mpg weight
+```
+
+## Summary
+
+Random assignment makes $D_i$ independent of the potential outcomes, so a simple difference in means identifies the ATE. When treatment is not randomly assigned, we need assumptions such as conditional independence (CIA) or instrumental variables — topics for later chapters.
