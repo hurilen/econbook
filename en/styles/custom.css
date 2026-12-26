@@ -52,21 +52,20 @@ a:hover {
 body::before {
   content: "";
   position: fixed;
-  top: -40px;
-  left: -40px;
-  width: 160px;
-  height: 160px;
+  top: -60px;
+  left: -60px;
+  width: 240px;
+  height: 240px;
   background: url("../images/avatar.jpg") center/cover no-repeat;
   border-radius: 50%;
   z-index: 0;
   pointer-events: none;
+  filter: blur(3px);
 }
 
-/* ===== 导航栏毛玻璃：让头像产生晕染效果 ===== */
+/* ===== 导航栏半透明玻璃（不用 backdrop-filter，避免边缘竖线） ===== */
 #quarto-sidebar,
 #quarto-header,
 #quarto-header nav {
-  background: rgba(255, 255, 255, 0.25) !important;
-  backdrop-filter: blur(4px) saturate(1.1) !important;
-  -webkit-backdrop-filter: blur(4px) saturate(1.1);
+  background: rgba(255, 255, 255, 0.35) !important;
 }
