@@ -1,0 +1,7 @@
+---
+title: "概率论与数理统计"
+---
+
+**[中文](../../index.html) | [English](../../en/chapters/probstat.html)**
+
+（本节内容待补充。）

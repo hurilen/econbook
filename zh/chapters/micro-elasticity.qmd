@@ -1,0 +1,7 @@
+---
+title: "弹性论"
+---
+
+**[中文](../../index.html) | [English](../../en/chapters/micro-elasticity.html)**
+
+（本节内容待补充。）

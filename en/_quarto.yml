@@ -13,15 +13,38 @@ book:
   author: "Author Name"
   date: "2026-12-27"
   description: "A knowledge site on causal inference and econometrics for economics researchers, with runnable Python and Stata examples."
+  favicon: images/avatar.jpg
   chapters:
     - index.qmd
     - about.qmd
-    - chapters/01-causal-inference.qmd
-    - chapters/02-did.qmd
-    - references.qmd
+    - part: "Calculus"
+      chapters:
+        - chapters/calculus.qmd
+    - part: "Linear Algebra"
+      chapters:
+        - chapters/linalg.qmd
+    - part: "Probability & Statistics"
+      chapters:
+        - chapters/probstat.qmd
+    - part: "Microeconomics"
+      chapters:
+        - chapters/micro-supply-demand.qmd
+        - chapters/micro-elasticity.qmd
+        - chapters/micro-utility.qmd
+    - part: "Macroeconomics"
+      chapters:
+        - chapters/macro.qmd
+    - part: "Econometrics"
+      chapters:
+        - chapters/metrics.qmd
+    - part: "Causal Inference"
+      chapters:
+        - chapters/01-causal-inference.qmd
+        - chapters/02-did.qmd
   sidebar:
     logo: images/avatar.jpg
     logo-alt: "avatar"
+    collapse-level: 1
 
 format:
   html:

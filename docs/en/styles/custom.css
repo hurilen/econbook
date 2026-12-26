@@ -45,10 +45,15 @@ a:hover {
 
 /* 侧边栏头部：让 logo 与标题并排（覆盖 Quartz 的垂直堆叠） */
 .sidebar-header.sidebar-header-stacked {
-  display: flex;
-  flex-direction: row;
+  display: flex !important;
+  flex-direction: row !important;
   align-items: center;
   gap: 0.6em;
+}
+
+/* 去掉标题上边距，确保和 logo 同一行 */
+.sidebar-header-stacked .sidebar-title {
+  margin-top: 0 !important;
 }
 
 /* 侧边栏小头像 logo：圆形、固定小尺寸 */

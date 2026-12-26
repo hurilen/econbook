@@ -13,15 +13,38 @@ book:
   author: "作者姓名"
   date: "2026-12-27"
   description: "面向经济学研究者的因果推断与计量经济学知识网站，含 Python 与 Stata 可运行代码示例。"
+  favicon: images/avatar.jpg
   chapters:
     - index.qmd
     - about.qmd
-    - chapters/01-causal-inference.qmd
-    - chapters/02-did.qmd
-    - references.qmd
+    - part: "微积分"
+      chapters:
+        - chapters/calculus.qmd
+    - part: "线性代数"
+      chapters:
+        - chapters/linalg.qmd
+    - part: "概率论与数理统计"
+      chapters:
+        - chapters/probstat.qmd
+    - part: "微观经济学"
+      chapters:
+        - chapters/micro-supply-demand.qmd
+        - chapters/micro-elasticity.qmd
+        - chapters/micro-utility.qmd
+    - part: "宏观经济学"
+      chapters:
+        - chapters/macro.qmd
+    - part: "计量经济学"
+      chapters:
+        - chapters/metrics.qmd
+    - part: "因果推断"
+      chapters:
+        - chapters/01-causal-inference.qmd
+        - chapters/02-did.qmd
   sidebar:
     logo: images/avatar.jpg
     logo-alt: "头像"
+    collapse-level: 1
 
 format:
   html:

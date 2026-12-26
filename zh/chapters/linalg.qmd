@@ -1,0 +1,7 @@
+---
+title: "线性代数"
+---
+
+**[中文](../../index.html) | [English](../../en/chapters/linalg.html)**
+
+（本节内容待补充。）
