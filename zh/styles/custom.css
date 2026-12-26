@@ -43,12 +43,25 @@ a:hover {
   font-weight: 600;
 }
 
-/* 侧边栏小头像 logo：圆形，与标题并排 */
-.sidebar-logo {
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  object-fit: cover;
+/* 侧边栏头部：让 logo 与标题并排（覆盖 Quartz 的垂直堆叠） */
+.sidebar-header.sidebar-header-stacked {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.6em;
+}
+
+/* 侧边栏小头像 logo：圆形、固定小尺寸 */
+.sidebar-header .sidebar-logo {
+  display: inline-block !important;
+  width: 38px !important;
+  height: 38px !important;
+  max-width: 38px !important;
+  max-height: 38px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  padding: 0 !important;
+  margin: 0 !important;
 }
 
 /* 侧边栏顶部暗红细线，呼应头像 */
