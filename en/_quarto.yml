@@ -8,8 +8,8 @@ execute:
   freeze: auto
 
 book:
-  title: "A Handbook for Economics Researchers"
-  subtitle: "Causal Inference and Econometric Methods"
+  title: "Li San'an"
+  subtitle: "A Handbook for Economics Researchers"
   author: "Author Name"
   date: "2026-12-27"
   description: "A knowledge site on causal inference and econometrics for economics researchers, with runnable Python and Stata examples."
@@ -19,9 +19,6 @@ book:
     - chapters/01-causal-inference.qmd
     - chapters/02-did.qmd
     - references.qmd
-  sidebar:
-    logo: images/avatar.jpg
-    logo-alt: "avatar"
 
 format:
   html:

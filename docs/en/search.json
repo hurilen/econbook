@@ -2,7 +2,7 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "A Handbook for Economics Researchers",
+    "title": "Li San’an",
     "section": "",
     "text": "0.1 How to use this site\nEnglish | 中文\nWelcome to this handbook — a knowledge site for economics researchers, focused on causal inference and modern econometric methods. Built with Quarto, every chapter provides both Python and Stata implementations. The code blocks are actually executed at render time and show real output, so you can copy them and reproduce the results locally.",
     "crumbs": [
@@ -12,7 +12,7 @@
   {
     "objectID": "index.html#how-to-use-this-site",
     "href": "index.html#how-to-use-this-site",
-    "title": "A Handbook for Economics Researchers",
+    "title": "Li San’an",
     "section": "",
     "text": "Use the sidebar to navigate chapters in order, or jump directly to a topic.\nEach code block has a copy button for one-click copying to your local environment.\nUse the language link at the top of every page to switch between English and Chinese.",
     "crumbs": [
@@ -22,7 +22,7 @@
   {
     "objectID": "index.html#overview",
     "href": "index.html#overview",
-    "title": "A Handbook for Economics Researchers",
+    "title": "Li San’an",
     "section": "0.2 Overview",
     "text": "0.2 Overview\n\nAbout the author — biography and academic CV\nCausal inference basics — the potential outcomes framework and identification\nDifference-in-Differences (DiD) — the classic 2×2 DiD and its extensions",
     "crumbs": [
