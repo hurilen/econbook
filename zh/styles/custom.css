@@ -63,9 +63,9 @@ body::before {
 }
 
 /* ===== 导航栏毛玻璃：让头像产生晕染效果 ===== */
-.nav-sidebar,
+#quarto-sidebar,
 #quarto-header {
   background: rgba(255, 255, 255, 0.5) !important;
-  backdrop-filter: blur(16px) saturate(1.2);
+  backdrop-filter: blur(16px) saturate(1.2) !important;
   -webkit-backdrop-filter: blur(16px) saturate(1.2);
 }
