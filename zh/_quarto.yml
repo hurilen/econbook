@@ -8,7 +8,7 @@ execute:
   freeze: auto
 
 book:
-  title: "李三安"
+  title: "李三安日知录"
   subtitle: "面向经济学研究者的知识手册"
   author: "作者姓名"
   date: "2026-12-27"
