@@ -43,29 +43,15 @@ a:hover {
   font-weight: 600;
 }
 
+/* 侧边栏小头像 logo：圆形，与标题并排 */
+.sidebar-logo {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
 /* 侧边栏顶部暗红细线，呼应头像 */
 .sidebar-header {
   border-bottom: 2px solid #8D1919;
-}
-
-/* ===== 左上角头像：顶部 1/4 探出页面，水平与侧边栏左边缘对齐 ===== */
-body::before {
-  content: "";
-  position: fixed;
-  top: -60px;
-  left: 100px;
-  width: 240px;
-  height: 240px;
-  background: url("../images/avatar.jpg") center/cover no-repeat;
-  border-radius: 50%;
-  z-index: 0;
-  pointer-events: none;
-  filter: blur(3px);
-}
-
-/* ===== 导航栏半透明玻璃（不用 backdrop-filter，避免边缘竖线） ===== */
-#quarto-sidebar,
-#quarto-header,
-#quarto-header nav {
-  background: rgba(255, 255, 255, 0.35) !important;
 }

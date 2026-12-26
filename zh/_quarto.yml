@@ -19,6 +19,9 @@ book:
     - chapters/01-causal-inference.qmd
     - chapters/02-did.qmd
     - references.qmd
+  sidebar:
+    logo: images/avatar.jpg
+    logo-alt: "头像"
 
 format:
   html:
