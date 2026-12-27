@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Li San’an Rizhilu",
     "section": "",
-    "text": "0.1 How to use this site\nEnglish | 中文\nWelcome to this handbook — a knowledge site for economics researchers, focused on causal inference and modern econometric methods. Built with Quarto, every chapter provides both Python and Stata implementations. The code blocks are actually executed at render time and show real output, so you can copy them and reproduce the results locally.",
+    "text": "How to use this site\nEnglish | 中文\nWelcome to this handbook — a knowledge site for economics researchers, focused on causal inference and modern econometric methods. Built with Quarto, every chapter provides both Python and Stata implementations. The code blocks are actually executed at render time and show real output, so you can copy them and reproduce the results locally.",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Preface</span>"
     ]
@@ -23,8 +23,8 @@
     "objectID": "index.html#overview",
     "href": "index.html#overview",
     "title": "Li San’an Rizhilu",
-    "section": "0.2 Overview",
-    "text": "0.2 Overview\n\nAbout the author — biography and academic CV\nCausal inference basics — the potential outcomes framework and identification\nDifference-in-Differences (DiD) — the classic 2×2 DiD and its extensions",
+    "section": "Overview",
+    "text": "Overview\n\nAbout the author — biography and academic CV\nCausal inference basics — the potential outcomes framework and identification\nDifference-in-Differences (DiD) — the classic 2×2 DiD and its extensions",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Preface</span>"
     ]
@@ -32,9 +32,9 @@
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "2  About & CV",
+    "title": "About & CV",
     "section": "",
-    "text": "2.1 Bio\nEnglish | 中文\n(Fill in your personal introduction: research interests, affiliation, etc.)",
+    "text": "Bio\nEnglish | 中文\n(Fill in your personal introduction: research interests, affiliation, etc.)",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>About & CV</span>"
     ]
@@ -42,9 +42,9 @@
   {
     "objectID": "about.html#education",
     "href": "about.html#education",
-    "title": "2  About & CV",
-    "section": "2.2 Education",
-    "text": "2.2 Education\n\n20XX–20XX, Ph.D., University of XX\n20XX–20XX, M.A., University of XX\n20XX–20XX, B.A., University of XX",
+    "title": "About & CV",
+    "section": "Education",
+    "text": "Education\n\n20XX–20XX, Ph.D., University of XX\n20XX–20XX, M.A., University of XX\n20XX–20XX, B.A., University of XX",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>About & CV</span>"
     ]
@@ -52,9 +52,9 @@
   {
     "objectID": "about.html#employment",
     "href": "about.html#employment",
-    "title": "2  About & CV",
-    "section": "2.3 Employment",
-    "text": "2.3 Employment\n\n20XX–present, XX institution, position",
+    "title": "About & CV",
+    "section": "Employment",
+    "text": "Employment\n\n20XX–present, XX institution, position",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>About & CV</span>"
     ]
@@ -62,9 +62,9 @@
   {
     "objectID": "about.html#publications",
     "href": "about.html#publications",
-    "title": "2  About & CV",
-    "section": "2.4 Publications",
-    "text": "2.4 Publications\n\nPaper title (Journal, Year)\nPaper title (Working paper)",
+    "title": "About & CV",
+    "section": "Publications",
+    "text": "Publications\n\nPaper title (Journal, Year)\nPaper title (Working paper)",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>About & CV</span>"
     ]
@@ -72,9 +72,9 @@
   {
     "objectID": "about.html#contact",
     "href": "about.html#contact",
-    "title": "2  About & CV",
-    "section": "2.5 Contact",
-    "text": "2.5 Contact\n\nEmail: your@email.com\nHomepage: https://username.github.io",
+    "title": "About & CV",
+    "section": "Contact",
+    "text": "Contact\n\nEmail: your@email.com\nHomepage: https://username.github.io",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>About & CV</span>"
     ]
@@ -82,9 +82,9 @@
   {
     "objectID": "chapters/calculus.html",
     "href": "chapters/calculus.html",
-    "title": "3  Calculus",
+    "title": "Calculus",
     "section": "",
-    "text": "English | 中文\n(This section is under construction.)",
+    "text": "Code\n\n\n\n\nEnglish | 中文\n(This section is under construction.)",
     "crumbs": [
       "Calculus",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Calculus</span>"
@@ -93,9 +93,9 @@
   {
     "objectID": "chapters/linalg.html",
     "href": "chapters/linalg.html",
-    "title": "4  Linear Algebra",
+    "title": "Linear Algebra",
     "section": "",
-    "text": "English | 中文\n(This section is under construction.)",
+    "text": "Code\n\n\n\n\nEnglish | 中文\n(This section is under construction.)",
     "crumbs": [
       "Linear Algebra",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Linear Algebra</span>"
@@ -104,9 +104,9 @@
   {
     "objectID": "chapters/probstat.html",
     "href": "chapters/probstat.html",
-    "title": "5  Probability & Mathematical Statistics",
+    "title": "Probability & Mathematical Statistics",
     "section": "",
-    "text": "English | 中文\n(This section is under construction.)",
+    "text": "Code\n\n\n\n\nEnglish | 中文\n(This section is under construction.)",
     "crumbs": [
       "Probability & Statistics",
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Probability & Mathematical Statistics</span>"
@@ -115,9 +115,9 @@
   {
     "objectID": "chapters/micro-supply-demand.html",
     "href": "chapters/micro-supply-demand.html",
-    "title": "6  Supply and Demand",
+    "title": "Supply and Demand",
     "section": "",
-    "text": "English | 中文\n(This section is under construction.)",
+    "text": "Code\n\n\n\n\nEnglish | 中文\n(This section is under construction.)",
     "crumbs": [
       "Microeconomics",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Supply and Demand</span>"
@@ -126,9 +126,9 @@
   {
     "objectID": "chapters/micro-elasticity.html",
     "href": "chapters/micro-elasticity.html",
-    "title": "7  Elasticity",
+    "title": "Elasticity",
     "section": "",
-    "text": "English | 中文\n(This section is under construction.)",
+    "text": "Code\n\n\n\n\nEnglish | 中文\n(This section is under construction.)",
     "crumbs": [
       "Microeconomics",
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>Elasticity</span>"
@@ -137,9 +137,9 @@
   {
     "objectID": "chapters/micro-utility.html",
     "href": "chapters/micro-utility.html",
-    "title": "8  Utility Theory",
+    "title": "Utility Theory",
     "section": "",
-    "text": "English | 中文\n(This section is under construction.)",
+    "text": "Code\n\n\n\n\nEnglish | 中文\n(This section is under construction.)",
     "crumbs": [
       "Microeconomics",
       "<span class='chapter-number'>8</span>  <span class='chapter-title'>Utility Theory</span>"
@@ -148,9 +148,9 @@
   {
     "objectID": "chapters/macro.html",
     "href": "chapters/macro.html",
-    "title": "9  Macroeconomics",
+    "title": "Macroeconomics",
     "section": "",
-    "text": "English | 中文\n(This section is under construction.)",
+    "text": "Code\n\n\n\n\nEnglish | 中文\n(This section is under construction.)",
     "crumbs": [
       "Macroeconomics",
       "<span class='chapter-number'>9</span>  <span class='chapter-title'>Macroeconomics</span>"
@@ -159,9 +159,9 @@
   {
     "objectID": "chapters/metrics.html",
     "href": "chapters/metrics.html",
-    "title": "10  Econometrics",
+    "title": "Econometrics",
     "section": "",
-    "text": "English | 中文\n(This section is under construction.)",
+    "text": "Code\n\n\n\n\nEnglish | 中文\n(This section is under construction.)",
     "crumbs": [
       "Econometrics",
       "<span class='chapter-number'>10</span>  <span class='chapter-title'>Econometrics</span>"
@@ -170,9 +170,9 @@
   {
     "objectID": "chapters/01-causal-inference.html",
     "href": "chapters/01-causal-inference.html",
-    "title": "11  Causal Inference Basics",
+    "title": "Causal Inference Basics",
     "section": "",
-    "text": "11.1 The potential outcomes framework\nEnglish | 中文\nAt the heart of causal inference is the potential outcomes framework. For individual \\(i\\), let \\(D_i \\in \\{0,1\\}\\) denote treatment, and let \\(Y_i(1)\\) and \\(Y_i(0)\\) be the outcomes under treatment and control. Only one is observed:\n\\[\nY_i = D_i \\cdot Y_i(1) + (1 - D_i) \\cdot Y_i(0)\n\\]\nThe individual treatment effect is \\(\\tau_i = Y_i(1) - Y_i(0)\\). Because the counterfactual is missing, we typically target the average treatment effect (ATE):\n\\[\n\\tau = \\mathbb{E}[Y(1) - Y(0)]\n\\]\nUnder random assignment, the difference in means between treated and control is an unbiased estimator of the ATE. The examples below demonstrate this with simulated data.",
+    "text": "The potential outcomes framework\nEnglish | 中文\nAt the heart of causal inference is the potential outcomes framework. For individual \\(i\\), let \\(D_i \\in \\{0,1\\}\\) denote treatment, and let \\(Y_i(1)\\) and \\(Y_i(0)\\) be the outcomes under treatment and control. Only one is observed:\n\\[\nY_i = D_i \\cdot Y_i(1) + (1 - D_i) \\cdot Y_i(0)\n\\]\nThe individual treatment effect is \\(\\tau_i = Y_i(1) - Y_i(0)\\). Because the counterfactual is missing, we typically target the average treatment effect (ATE):\n\\[\n\\tau = \\mathbb{E}[Y(1) - Y(0)]\n\\]\nUnder random assignment, the difference in means between treated and control is an unbiased estimator of the ATE. The examples below demonstrate this with simulated data.",
     "crumbs": [
       "Causal Inference",
       "<span class='chapter-number'>11</span>  <span class='chapter-title'>Causal Inference Basics</span>"
@@ -181,9 +181,9 @@
   {
     "objectID": "chapters/01-causal-inference.html#the-potential-outcomes-framework",
     "href": "chapters/01-causal-inference.html#the-potential-outcomes-framework",
-    "title": "11  Causal Inference Basics",
+    "title": "Causal Inference Basics",
     "section": "",
-    "text": "11.1.1 Stata example\nsysuse auto, clear\nregress price mpg weight\n\n\n11.1.2 Python example\n\nimport numpy as np\nimport pandas as pd\n\nnp.random.seed(123)\nn = 1000\nd = np.random.binomial(1, 0.5, n)               # random assignment\ny0 = 1 + np.random.normal(0, 1, n)              # potential outcome Y(0)\ny1 = 3 + np.random.normal(0, 1, n)              # potential outcome Y(1), true ATE = 2\ny = d * y1 + (1 - d) * y0                       # observed outcome\n\ndf = pd.DataFrame({\"d\": d, \"y\": y})\nate = df[df.d == 1].y.mean() - df[df.d == 0].y.mean()\nprint(f\"Estimated ATE from difference in means ≈ {ate:.3f} (true value = 2.000)\")\n\nEstimated ATE from difference in means ≈ 2.039 (true value = 2.000)",
+    "text": "Stata example\nsysuse auto, clear\nregress price mpg weight\n\n\nPython example\n\nimport numpy as np\nimport pandas as pd\n\nnp.random.seed(123)\nn = 1000\nd = np.random.binomial(1, 0.5, n)               # random assignment\ny0 = 1 + np.random.normal(0, 1, n)              # potential outcome Y(0)\ny1 = 3 + np.random.normal(0, 1, n)              # potential outcome Y(1), true ATE = 2\ny = d * y1 + (1 - d) * y0                       # observed outcome\n\ndf = pd.DataFrame({\"d\": d, \"y\": y})\nate = df[df.d == 1].y.mean() - df[df.d == 0].y.mean()\nprint(f\"Estimated ATE from difference in means ≈ {ate:.3f} (true value = 2.000)\")\n\nEstimated ATE from difference in means ≈ 2.039 (true value = 2.000)",
     "crumbs": [
       "Causal Inference",
       "<span class='chapter-number'>11</span>  <span class='chapter-title'>Causal Inference Basics</span>"
@@ -192,9 +192,9 @@
   {
     "objectID": "chapters/01-causal-inference.html#summary",
     "href": "chapters/01-causal-inference.html#summary",
-    "title": "11  Causal Inference Basics",
-    "section": "11.2 Summary",
-    "text": "11.2 Summary\nRandom assignment makes \\(D_i\\) independent of the potential outcomes, so a simple difference in means identifies the ATE. When treatment is not randomly assigned, we need assumptions such as conditional independence (CIA) or instrumental variables — topics for later chapters.",
+    "title": "Causal Inference Basics",
+    "section": "Summary",
+    "text": "Summary\nRandom assignment makes \\(D_i\\) independent of the potential outcomes, so a simple difference in means identifies the ATE. When treatment is not randomly assigned, we need assumptions such as conditional independence (CIA) or instrumental variables — topics for later chapters.",
     "crumbs": [
       "Causal Inference",
       "<span class='chapter-number'>11</span>  <span class='chapter-title'>Causal Inference Basics</span>"
@@ -203,9 +203,9 @@
   {
     "objectID": "chapters/02-did.html",
     "href": "chapters/02-did.html",
-    "title": "12  Difference-in-Differences (DiD)",
+    "title": "Difference-in-Differences (DiD)",
     "section": "",
-    "text": "12.1 The classic 2×2 DiD\nEnglish | 中文\nWhen treatment turns on at a point in time for a subset of units, Difference-in-Differences (DiD) identifies the treatment effect by comparing the pre-post change of the treated group with that of the control group. The key identifying assumption is parallel trends: absent treatment, the two groups would have followed the same trend.\nThe DiD estimator is:\n\\[\n\\hat{\\tau}_{DiD} = \\left(\\bar{Y}_{T,1} - \\bar{Y}_{T,0}\\right) - \\left(\\bar{Y}_{C,1} - \\bar{Y}_{C,0}\\right)\n\\]",
+    "text": "The classic 2×2 DiD\nEnglish | 中文\nWhen treatment turns on at a point in time for a subset of units, Difference-in-Differences (DiD) identifies the treatment effect by comparing the pre-post change of the treated group with that of the control group. The key identifying assumption is parallel trends: absent treatment, the two groups would have followed the same trend.\nThe DiD estimator is:\n\\[\n\\hat{\\tau}_{DiD} = \\left(\\bar{Y}_{T,1} - \\bar{Y}_{T,0}\\right) - \\left(\\bar{Y}_{C,1} - \\bar{Y}_{C,0}\\right)\n\\]",
     "crumbs": [
       "Causal Inference",
       "<span class='chapter-number'>12</span>  <span class='chapter-title'>Difference-in-Differences (DiD)</span>"
@@ -214,9 +214,9 @@
   {
     "objectID": "chapters/02-did.html#the-classic-22-did",
     "href": "chapters/02-did.html#the-classic-22-did",
-    "title": "12  Difference-in-Differences (DiD)",
+    "title": "Difference-in-Differences (DiD)",
     "section": "",
-    "text": "12.1.1 Stata example\nclear\nset seed 0\nset obs 400\ngen t = mod(_n, 2)\ngen g = floor((_n-1)/2)\ngen treat = g &lt; 100\ngen post = t\ngen y = 5 + 3*t + 1*treat + 2*treat*post + rnormal(0, 0.5)\nregress y treat##post\n\n\n12.1.2 Python example\n\nimport numpy as np\nimport pandas as pd\n\nnp.random.seed(0)\nn = 400\nt = np.tile([0, 1], n // 2)                    # period: 0 = pre, 1 = post\ng = np.repeat(np.arange(n // 2), 2)            # unit id\ntreat = (g &lt; n // 4).astype(int)               # first quarter are treated\npost = t                                       # treatment occurs only in period 1\n\n# True treatment effect = 2\ny = 5 + 3*t + 1*treat + 2*treat*post + np.random.normal(0, 0.5, n)\ndf = pd.DataFrame({\"g\": g, \"t\": t, \"treat\": treat, \"post\": post, \"y\": y})\n\n# DiD estimator\ndid = (df[(df.treat==1)&(df.post==1)].y.mean() - df[(df.treat==1)&(df.post==0)].y.mean()) \\\n    - (df[(df.treat==0)&(df.post==1)].y.mean() - df[(df.treat==0)&(df.post==0)].y.mean())\nprint(f\"DiD estimator ≈ {did:.3f} (true value = 2.000)\")\n\nDiD estimator ≈ 2.057 (true value = 2.000)",
+    "text": "Stata example\nclear\nset seed 0\nset obs 400\ngen t = mod(_n, 2)\ngen g = floor((_n-1)/2)\ngen treat = g &lt; 100\ngen post = t\ngen y = 5 + 3*t + 1*treat + 2*treat*post + rnormal(0, 0.5)\nregress y treat##post\n\n\nPython example\n\nimport numpy as np\nimport pandas as pd\n\nnp.random.seed(0)\nn = 400\nt = np.tile([0, 1], n // 2)                    # period: 0 = pre, 1 = post\ng = np.repeat(np.arange(n // 2), 2)            # unit id\ntreat = (g &lt; n // 4).astype(int)               # first quarter are treated\npost = t                                       # treatment occurs only in period 1\n\n# True treatment effect = 2\ny = 5 + 3*t + 1*treat + 2*treat*post + np.random.normal(0, 0.5, n)\ndf = pd.DataFrame({\"g\": g, \"t\": t, \"treat\": treat, \"post\": post, \"y\": y})\n\n# DiD estimator\ndid = (df[(df.treat==1)&(df.post==1)].y.mean() - df[(df.treat==1)&(df.post==0)].y.mean()) \\\n    - (df[(df.treat==0)&(df.post==1)].y.mean() - df[(df.treat==0)&(df.post==0)].y.mean())\nprint(f\"DiD estimator ≈ {did:.3f} (true value = 2.000)\")\n\nDiD estimator ≈ 2.057 (true value = 2.000)",
     "crumbs": [
       "Causal Inference",
       "<span class='chapter-number'>12</span>  <span class='chapter-title'>Difference-in-Differences (DiD)</span>"
@@ -225,9 +225,9 @@
   {
     "objectID": "chapters/02-did.html#summary",
     "href": "chapters/02-did.html#summary",
-    "title": "12  Difference-in-Differences (DiD)",
-    "section": "12.2 Summary",
-    "text": "12.2 Summary\nThe DiD estimator is the coefficient on the interaction term treat × post in a regression. Parallel trends is the critical assumption; later chapters cover event-study plots and modern extensions with staggered adoption.",
+    "title": "Difference-in-Differences (DiD)",
+    "section": "Summary",
+    "text": "Summary\nThe DiD estimator is the coefficient on the interaction term treat × post in a regression. Parallel trends is the critical assumption; later chapters cover event-study plots and modern extensions with staggered adoption.",
     "crumbs": [
       "Causal Inference",
       "<span class='chapter-number'>12</span>  <span class='chapter-title'>Difference-in-Differences (DiD)</span>"

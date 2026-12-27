@@ -50,6 +50,8 @@ format:
   html:
     theme: cosmo
     css: styles/custom.css
+    number-sections: false
+    title-block-style: none
     code-fold: false
     code-copy: true
     code-tools: true

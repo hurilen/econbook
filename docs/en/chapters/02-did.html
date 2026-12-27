@@ -8,7 +8,7 @@
 
 <meta name="description" content="A knowledge site on causal inference and econometrics for economics researchers, with runnable Python and Stata examples.">
 
-<title>12&nbsp; Difference-in-Differences (DiD) – Li San'an Rizhilu</title>
+<title>Difference-in-Differences (DiD) – Li San'an Rizhilu</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -84,7 +84,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-fc3b36746e1955fb88c77d3f07db1d35.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-5de97428b1778420ecd45abbc40babf6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -156,7 +156,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/01-causal-inference.html">Causal Inference</a></li><li class="breadcrumb-item"><a href="../chapters/02-did.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Difference-in-Differences (DiD)</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/01-causal-inference.html">Causal Inference</a></li><li class="breadcrumb-item"><a href="../chapters/02-did.html"><span class="chapter-title">Difference-in-Differences (DiD)</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -187,14 +187,12 @@ window.Quarto = {
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Preface</span></span></a>
+  <a href="../index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Preface</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../about.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">About &amp; CV</span></span></a>
+  <a href="../about.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">About &amp; CV</span></a>
   </div>
 </li>
         <li class="sidebar-item sidebar-item-section">
@@ -205,8 +203,7 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/calculus.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Calculus</span></span></a>
+  <a href="../chapters/calculus.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Calculus</span></a>
   </div>
 </li>
       </ul>
@@ -219,8 +216,7 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/linalg.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Linear Algebra</span></span></a>
+  <a href="../chapters/linalg.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Linear Algebra</span></a>
   </div>
 </li>
       </ul>
@@ -233,8 +229,7 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/probstat.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Probability &amp; Mathematical Statistics</span></span></a>
+  <a href="../chapters/probstat.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Probability &amp; Mathematical Statistics</span></a>
   </div>
 </li>
       </ul>
@@ -247,20 +242,17 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/micro-supply-demand.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Supply and Demand</span></span></a>
+  <a href="../chapters/micro-supply-demand.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Supply and Demand</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/micro-elasticity.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Elasticity</span></span></a>
+  <a href="../chapters/micro-elasticity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Elasticity</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/micro-utility.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Utility Theory</span></span></a>
+  <a href="../chapters/micro-utility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Utility Theory</span></a>
   </div>
 </li>
       </ul>
@@ -273,8 +265,7 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/macro.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Macroeconomics</span></span></a>
+  <a href="../chapters/macro.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Macroeconomics</span></a>
   </div>
 </li>
       </ul>
@@ -287,8 +278,7 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/metrics.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Econometrics</span></span></a>
+  <a href="../chapters/metrics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Econometrics</span></a>
   </div>
 </li>
       </ul>
@@ -301,14 +291,12 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/01-causal-inference.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Causal Inference Basics</span></span></a>
+  <a href="../chapters/01-causal-inference.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Causal Inference Basics</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/02-did.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Difference-in-Differences (DiD)</span></span></a>
+  <a href="../chapters/02-did.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Difference-in-Differences (DiD)</span></a>
   </div>
 </li>
       </ul>
@@ -323,47 +311,34 @@ window.Quarto = {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#the-classic-22-did" id="toc-the-classic-22-did" class="nav-link active" data-scroll-target="#the-classic-22-did"><span class="header-section-number">12.1</span> The classic 2×2 DiD</a>
+  <li><a href="#the-classic-22-did" id="toc-the-classic-22-did" class="nav-link active" data-scroll-target="#the-classic-22-did">The classic 2×2 DiD</a>
   <ul class="collapse">
-  <li><a href="#stata-example" id="toc-stata-example" class="nav-link" data-scroll-target="#stata-example"><span class="header-section-number">12.1.1</span> Stata example</a></li>
-  <li><a href="#python-example" id="toc-python-example" class="nav-link" data-scroll-target="#python-example"><span class="header-section-number">12.1.2</span> Python example</a></li>
+  <li><a href="#stata-example" id="toc-stata-example" class="nav-link" data-scroll-target="#stata-example">Stata example</a></li>
+  <li><a href="#python-example" id="toc-python-example" class="nav-link" data-scroll-target="#python-example">Python example</a></li>
   </ul></li>
-  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">12.2</span> Summary</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/01-causal-inference.html">Causal Inference</a></li><li class="breadcrumb-item"><a href="../chapters/02-did.html"><span class="chapter-title">Difference-in-Differences (DiD)</span></a></li></ol></nav><h1 class="title display-7"><span class="chapter-title">Difference-in-Differences (DiD)</span></h1></header>
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/01-causal-inference.html">Causal Inference</a></li><li class="breadcrumb-item"><a href="../chapters/02-did.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Difference-in-Differences (DiD)</span></a></li></ol></nav>
-<div class="quarto-title">
-<div class="quarto-title-block"><div><h1 class="title"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Difference-in-Differences (DiD)</span></h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
-</div>
-
-
-
-<div class="quarto-title-meta">
-
-    
-  
-    
-  </div>
-  
-
+<header id="title-block-header">
+<div class="quarto-title-block d-none d-lg-block"><div><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
 
 </header>
 
 
 <p><strong><a href="../../index.html">English</a> | <a href="../../zh/chapters/02-did.html">中文</a></strong></p>
-<section id="the-classic-22-did" class="level2" data-number="12.1">
-<h2 data-number="12.1" class="anchored" data-anchor-id="the-classic-22-did"><span class="header-section-number">12.1</span> The classic 2×2 DiD</h2>
+<section id="the-classic-22-did" class="level2">
+<h2 class="anchored" data-anchor-id="the-classic-22-did">The classic 2×2 DiD</h2>
 <p>When treatment turns on at a point in time for a subset of units, <strong>Difference-in-Differences</strong> (DiD) identifies the treatment effect by comparing the pre-post change of the treated group with that of the control group. The key identifying assumption is <strong>parallel trends</strong>: absent treatment, the two groups would have followed the same trend.</p>
 <p>The DiD estimator is:</p>
 <p><span class="math display">\[
 \hat{\tau}_{DiD} = \left(\bar{Y}_{T,1} - \bar{Y}_{T,0}\right) - \left(\bar{Y}_{C,1} - \bar{Y}_{C,0}\right)
 \]</span></p>
-<section id="stata-example" class="level3" data-number="12.1.1">
-<h3 data-number="12.1.1" class="anchored" data-anchor-id="stata-example"><span class="header-section-number">12.1.1</span> Stata example</h3>
+<section id="stata-example" class="level3">
+<h3 class="anchored" data-anchor-id="stata-example">Stata example</h3>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode stata code-with-copy"><code class="sourceCode stata"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">clear</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="kw">set</span> <span class="dv">seed</span> 0</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="kw">set</span> <span class="kw">obs</span> 400</span>
@@ -374,8 +349,8 @@ window.Quarto = {
 <span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="kw">gen</span> <span class="fu">y</span> = 5 + 3*t + 1*treat + 2*treat*<span class="kw">post</span> + rnormal(0, 0.5)</span>
 <span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="kw">regress</span> <span class="fu">y</span> treat##post</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
-<section id="python-example" class="level3" data-number="12.1.2">
-<h3 data-number="12.1.2" class="anchored" data-anchor-id="python-example"><span class="header-section-number">12.1.2</span> Python example</h3>
+<section id="python-example" class="level3">
+<h3 class="anchored" data-anchor-id="python-example">Python example</h3>
 <div id="d0f07f44" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
@@ -401,8 +376,8 @@ window.Quarto = {
 </div>
 </section>
 </section>
-<section id="summary" class="level2" data-number="12.2">
-<h2 data-number="12.2" class="anchored" data-anchor-id="summary"><span class="header-section-number">12.2</span> Summary</h2>
+<section id="summary" class="level2">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
 <p>The DiD estimator is the coefficient on the interaction term <code>treat × post</code> in a regression. Parallel trends is the critical assumption; later chapters cover event-study plots and modern extensions with staggered adoption.</p>
 
 
@@ -941,7 +916,7 @@ window.Quarto = {
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
       <a href="../chapters/01-causal-inference.html" class="pagination-link" aria-label="Causal Inference Basics">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Causal Inference Basics</span></span>
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Causal Inference Basics</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">

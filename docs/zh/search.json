@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "李三安日知录",
     "section": "",
-    "text": "0.1 如何使用本站\n中文 | English\n欢迎来到这本手册。这是一个面向经济学研究者的知识网站，聚焦于因果推断与现代计量经济学方法。本站使用 Quarto 构建，每一章的代码示例同时提供 Python 与 Stata 两种实现，并在渲染时真正运行、展示真实输出，读者可直接复制到本地复现。",
+    "text": "如何使用本站\n中文 | English\n欢迎来到这本手册。这是一个面向经济学研究者的知识网站，聚焦于因果推断与现代计量经济学方法。本站使用 Quarto 构建，每一章的代码示例同时提供 Python 与 Stata 两种实现，并在渲染时真正运行、展示真实输出，读者可直接复制到本地复现。",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>前言</span>"
     ]
@@ -23,8 +23,8 @@
     "objectID": "index.html#目录概览",
     "href": "index.html#目录概览",
     "title": "李三安日知录",
-    "section": "0.2 目录概览",
-    "text": "0.2 目录概览\n\n个人简介与学术履历 — 关于作者\n因果推断基础 — 潜在结果框架与识别\n双重差分（DiD） — 经典 2×2 DiD 及其扩展",
+    "section": "目录概览",
+    "text": "目录概览\n\n个人简介与学术履历 — 关于作者\n因果推断基础 — 潜在结果框架与识别\n双重差分（DiD） — 经典 2×2 DiD 及其扩展",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>前言</span>"
     ]
@@ -32,9 +32,9 @@
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "2  个人简介与学术履历",
+    "title": "个人简介与学术履历",
     "section": "",
-    "text": "2.1 简介\n中文 | English\n（在此填写你的个人介绍：研究方向、研究兴趣、所在机构等。）",
+    "text": "简介\n中文 | English\n（在此填写你的个人介绍：研究方向、研究兴趣、所在机构等。）",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>个人简介与学术履历</span>"
     ]
@@ -42,9 +42,9 @@
   {
     "objectID": "about.html#教育背景",
     "href": "about.html#教育背景",
-    "title": "2  个人简介与学术履历",
-    "section": "2.2 教育背景",
-    "text": "2.2 教育背景\n\n20XX–20XX，XX 大学，博士学位\n20XX–20XX，XX 大学，硕士学位\n20XX–20XX，XX 大学，学士学位",
+    "title": "个人简介与学术履历",
+    "section": "教育背景",
+    "text": "教育背景\n\n20XX–20XX，XX 大学，博士学位\n20XX–20XX，XX 大学，硕士学位\n20XX–20XX，XX 大学，学士学位",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>个人简介与学术履历</span>"
     ]
@@ -52,9 +52,9 @@
   {
     "objectID": "about.html#工作经历",
     "href": "about.html#工作经历",
-    "title": "2  个人简介与学术履历",
-    "section": "2.3 工作经历",
-    "text": "2.3 工作经历\n\n20XX–至今，XX 机构，职务",
+    "title": "个人简介与学术履历",
+    "section": "工作经历",
+    "text": "工作经历\n\n20XX–至今，XX 机构，职务",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>个人简介与学术履历</span>"
     ]
@@ -62,9 +62,9 @@
   {
     "objectID": "about.html#论文与发表",
     "href": "about.html#论文与发表",
-    "title": "2  个人简介与学术履历",
-    "section": "2.4 论文与发表",
-    "text": "2.4 论文与发表\n\n论文标题（期刊，年份）\n论文标题（工作论文）",
+    "title": "个人简介与学术履历",
+    "section": "论文与发表",
+    "text": "论文与发表\n\n论文标题（期刊，年份）\n论文标题（工作论文）",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>个人简介与学术履历</span>"
     ]
@@ -72,9 +72,9 @@
   {
     "objectID": "about.html#联系方式",
     "href": "about.html#联系方式",
-    "title": "2  个人简介与学术履历",
-    "section": "2.5 联系方式",
-    "text": "2.5 联系方式\n\n邮箱：your@email.com\n个人主页：https://username.github.io",
+    "title": "个人简介与学术履历",
+    "section": "联系方式",
+    "text": "联系方式\n\n邮箱：your@email.com\n个人主页：https://username.github.io",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>个人简介与学术履历</span>"
     ]
@@ -82,9 +82,9 @@
   {
     "objectID": "chapters/calculus.html",
     "href": "chapters/calculus.html",
-    "title": "3  微积分",
+    "title": "微积分",
     "section": "",
-    "text": "中文 | English\n（本节内容待补充。）",
+    "text": "代码\n\n\n\n\n中文 | English\n（本节内容待补充。）",
     "crumbs": [
       "微积分",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>微积分</span>"
@@ -93,9 +93,9 @@
   {
     "objectID": "chapters/linalg.html",
     "href": "chapters/linalg.html",
-    "title": "4  线性代数",
+    "title": "线性代数",
     "section": "",
-    "text": "中文 | English\n（本节内容待补充。）",
+    "text": "代码\n\n\n\n\n中文 | English\n（本节内容待补充。）",
     "crumbs": [
       "线性代数",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>线性代数</span>"
@@ -104,9 +104,9 @@
   {
     "objectID": "chapters/probstat.html",
     "href": "chapters/probstat.html",
-    "title": "5  概率论与数理统计",
+    "title": "概率论与数理统计",
     "section": "",
-    "text": "中文 | English\n（本节内容待补充。）",
+    "text": "代码\n\n\n\n\n中文 | English\n（本节内容待补充。）",
     "crumbs": [
       "概率论与数理统计",
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>概率论与数理统计</span>"
@@ -115,9 +115,9 @@
   {
     "objectID": "chapters/micro-supply-demand.html",
     "href": "chapters/micro-supply-demand.html",
-    "title": "6  供给与需求",
+    "title": "供给与需求",
     "section": "",
-    "text": "中文 | English\n（本节内容待补充。）",
+    "text": "代码\n\n\n\n\n中文 | English\n（本节内容待补充。）",
     "crumbs": [
       "微观经济学",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>供给与需求</span>"
@@ -126,9 +126,9 @@
   {
     "objectID": "chapters/micro-elasticity.html",
     "href": "chapters/micro-elasticity.html",
-    "title": "7  弹性论",
+    "title": "弹性论",
     "section": "",
-    "text": "中文 | English\n（本节内容待补充。）",
+    "text": "代码\n\n\n\n\n中文 | English\n（本节内容待补充。）",
     "crumbs": [
       "微观经济学",
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>弹性论</span>"
@@ -137,9 +137,9 @@
   {
     "objectID": "chapters/micro-utility.html",
     "href": "chapters/micro-utility.html",
-    "title": "8  效用论",
+    "title": "效用论",
     "section": "",
-    "text": "中文 | English\n（本节内容待补充。）",
+    "text": "代码\n\n\n\n\n中文 | English\n（本节内容待补充。）",
     "crumbs": [
       "微观经济学",
       "<span class='chapter-number'>8</span>  <span class='chapter-title'>效用论</span>"
@@ -148,9 +148,9 @@
   {
     "objectID": "chapters/macro.html",
     "href": "chapters/macro.html",
-    "title": "9  宏观经济学",
+    "title": "宏观经济学",
     "section": "",
-    "text": "中文 | English\n（本节内容待补充。）",
+    "text": "代码\n\n\n\n\n中文 | English\n（本节内容待补充。）",
     "crumbs": [
       "宏观经济学",
       "<span class='chapter-number'>9</span>  <span class='chapter-title'>宏观经济学</span>"
@@ -159,9 +159,9 @@
   {
     "objectID": "chapters/metrics.html",
     "href": "chapters/metrics.html",
-    "title": "10  计量经济学",
+    "title": "计量经济学",
     "section": "",
-    "text": "中文 | English\n（本节内容待补充。）",
+    "text": "代码\n\n\n\n\n中文 | English\n（本节内容待补充。）",
     "crumbs": [
       "计量经济学",
       "<span class='chapter-number'>10</span>  <span class='chapter-title'>计量经济学</span>"
@@ -170,9 +170,9 @@
   {
     "objectID": "chapters/01-causal-inference.html",
     "href": "chapters/01-causal-inference.html",
-    "title": "11  因果推断基础",
+    "title": "因果推断基础",
     "section": "",
-    "text": "11.1 潜在结果框架\n中文 | English\n因果推断的核心是潜在结果框架（potential outcomes framework）。对个体 \\(i\\)，记处理变量为 \\(D_i \\in \\{0,1\\}\\)，潜在结果 \\(Y_i(1)\\) 与 \\(Y_i(0)\\) 分别表示「接受处理」与「未接受处理」时会出现的结果。我们只能观察到其中一个：\n\\[\nY_i = D_i \\cdot Y_i(1) + (1 - D_i) \\cdot Y_i(0)\n\\]\n个体处理效应为 \\(\\tau_i = Y_i(1) - Y_i(0)\\)。由于反事实缺失，我们通常关注平均处理效应（ATE）：\n\\[\n\\tau = \\mathbb{E}[Y(1) - Y(0)]\n\\]\n在随机分配下，处理组与对照组的均值差异是 ATE 的无偏估计。下面用模拟数据演示。",
+    "text": "潜在结果框架\n中文 | English\n因果推断的核心是潜在结果框架（potential outcomes framework）。对个体 \\(i\\)，记处理变量为 \\(D_i \\in \\{0,1\\}\\)，潜在结果 \\(Y_i(1)\\) 与 \\(Y_i(0)\\) 分别表示「接受处理」与「未接受处理」时会出现的结果。我们只能观察到其中一个：\n\\[\nY_i = D_i \\cdot Y_i(1) + (1 - D_i) \\cdot Y_i(0)\n\\]\n个体处理效应为 \\(\\tau_i = Y_i(1) - Y_i(0)\\)。由于反事实缺失，我们通常关注平均处理效应（ATE）：\n\\[\n\\tau = \\mathbb{E}[Y(1) - Y(0)]\n\\]\n在随机分配下，处理组与对照组的均值差异是 ATE 的无偏估计。下面用模拟数据演示。",
     "crumbs": [
       "因果推断",
       "<span class='chapter-number'>11</span>  <span class='chapter-title'>因果推断基础</span>"
@@ -181,9 +181,9 @@
   {
     "objectID": "chapters/01-causal-inference.html#潜在结果框架",
     "href": "chapters/01-causal-inference.html#潜在结果框架",
-    "title": "11  因果推断基础",
+    "title": "因果推断基础",
     "section": "",
-    "text": "11.1.1 Stata 示例\nsysuse auto, clear\nregress price mpg weight\n\n\n11.1.2 Python 示例\n\nimport numpy as np\nimport pandas as pd\n\nnp.random.seed(123)\nn = 1000\nd = np.random.binomial(1, 0.5, n)               # 随机分配处理\ny0 = 1 + np.random.normal(0, 1, n)              # 潜在结果 Y(0)\ny1 = 3 + np.random.normal(0, 1, n)              # 潜在结果 Y(1)，真实 ATE = 2\ny = d * y1 + (1 - d) * y0                       # 观察到的结果\n\ndf = pd.DataFrame({\"d\": d, \"y\": y})\nate = df[df.d == 1].y.mean() - df[df.d == 0].y.mean()\nprint(f\"随机分配下，均值差异估计的 ATE ≈ {ate:.3f}（真实值 = 2.000）\")\n\n随机分配下，均值差异估计的 ATE ≈ 2.039（真实值 = 2.000）",
+    "text": "Stata 示例\nsysuse auto, clear\nregress price mpg weight\n\n\nPython 示例\n\nimport numpy as np\nimport pandas as pd\n\nnp.random.seed(123)\nn = 1000\nd = np.random.binomial(1, 0.5, n)               # 随机分配处理\ny0 = 1 + np.random.normal(0, 1, n)              # 潜在结果 Y(0)\ny1 = 3 + np.random.normal(0, 1, n)              # 潜在结果 Y(1)，真实 ATE = 2\ny = d * y1 + (1 - d) * y0                       # 观察到的结果\n\ndf = pd.DataFrame({\"d\": d, \"y\": y})\nate = df[df.d == 1].y.mean() - df[df.d == 0].y.mean()\nprint(f\"随机分配下，均值差异估计的 ATE ≈ {ate:.3f}（真实值 = 2.000）\")\n\n随机分配下，均值差异估计的 ATE ≈ 2.039（真实值 = 2.000）",
     "crumbs": [
       "因果推断",
       "<span class='chapter-number'>11</span>  <span class='chapter-title'>因果推断基础</span>"
@@ -192,9 +192,9 @@
   {
     "objectID": "chapters/01-causal-inference.html#小结",
     "href": "chapters/01-causal-inference.html#小结",
-    "title": "11  因果推断基础",
-    "section": "11.2 小结",
-    "text": "11.2 小结\n随机分配使得 \\(D_i\\) 与潜在结果独立，从而可以用简单的均值差异识别 ATE。当处理非随机时，需要依赖条件独立假设（CIA）或工具变量等方法，这些将在后续章节展开。",
+    "title": "因果推断基础",
+    "section": "小结",
+    "text": "小结\n随机分配使得 \\(D_i\\) 与潜在结果独立，从而可以用简单的均值差异识别 ATE。当处理非随机时，需要依赖条件独立假设（CIA）或工具变量等方法，这些将在后续章节展开。",
     "crumbs": [
       "因果推断",
       "<span class='chapter-number'>11</span>  <span class='chapter-title'>因果推断基础</span>"
@@ -203,9 +203,9 @@
   {
     "objectID": "chapters/02-did.html",
     "href": "chapters/02-did.html",
-    "title": "12  双重差分（DiD）",
+    "title": "双重差分（DiD）",
     "section": "",
-    "text": "12.1 经典 2×2 DiD\n中文 | English\n当处理在某一时点对一部分个体生效时，双重差分（Difference-in-Differences, DiD）通过比较处理组与对照组在前后两期的变化来识别处理效应。核心识别假设是平行趋势（parallel trends）：若没有处理，两组的结果会以相同趋势变化。\nDiD 估计量可写为：\n\\[\n\\hat{\\tau}_{DiD} = \\left(\\bar{Y}_{T,1} - \\bar{Y}_{T,0}\\right) - \\left(\\bar{Y}_{C,1} - \\bar{Y}_{C,0}\\right)\n\\]",
+    "text": "经典 2×2 DiD\n中文 | English\n当处理在某一时点对一部分个体生效时，双重差分（Difference-in-Differences, DiD）通过比较处理组与对照组在前后两期的变化来识别处理效应。核心识别假设是平行趋势（parallel trends）：若没有处理，两组的结果会以相同趋势变化。\nDiD 估计量可写为：\n\\[\n\\hat{\\tau}_{DiD} = \\left(\\bar{Y}_{T,1} - \\bar{Y}_{T,0}\\right) - \\left(\\bar{Y}_{C,1} - \\bar{Y}_{C,0}\\right)\n\\]",
     "crumbs": [
       "因果推断",
       "<span class='chapter-number'>12</span>  <span class='chapter-title'>双重差分（DiD）</span>"
@@ -214,9 +214,9 @@
   {
     "objectID": "chapters/02-did.html#经典-22-did",
     "href": "chapters/02-did.html#经典-22-did",
-    "title": "12  双重差分（DiD）",
+    "title": "双重差分（DiD）",
     "section": "",
-    "text": "12.1.1 Stata 示例\nclear\nset seed 0\nset obs 400\ngen t = mod(_n, 2)\ngen g = floor((_n-1)/2)\ngen treat = g &lt; 100\ngen post = t\ngen y = 5 + 3*t + 1*treat + 2*treat*post + rnormal(0, 0.5)\nregress y treat##post\n\n\n12.1.2 Python 示例\n\nimport numpy as np\nimport pandas as pd\n\nnp.random.seed(0)\nn = 400\nt = np.tile([0, 1], n // 2)                    # 时期：0 = 处理前，1 = 处理后\ng = np.repeat(np.arange(n // 2), 2)            # 个体编号\ntreat = (g &lt; n // 4).astype(int)               # 前 1/4 个体为处理组\npost = t                                       # 处理仅在第 1 期发生\n\n# 真实处理效应 = 2\ny = 5 + 3*t + 1*treat + 2*treat*post + np.random.normal(0, 0.5, n)\ndf = pd.DataFrame({\"g\": g, \"t\": t, \"treat\": treat, \"post\": post, \"y\": y})\n\n# DiD 估计量\ndid = (df[(df.treat==1)&(df.post==1)].y.mean() - df[(df.treat==1)&(df.post==0)].y.mean()) \\\n    - (df[(df.treat==0)&(df.post==1)].y.mean() - df[(df.treat==0)&(df.post==0)].y.mean())\nprint(f\"DiD 估计量 ≈ {did:.3f}（真实值 = 2.000）\")\n\nDiD 估计量 ≈ 2.057（真实值 = 2.000）",
+    "text": "Stata 示例\nclear\nset seed 0\nset obs 400\ngen t = mod(_n, 2)\ngen g = floor((_n-1)/2)\ngen treat = g &lt; 100\ngen post = t\ngen y = 5 + 3*t + 1*treat + 2*treat*post + rnormal(0, 0.5)\nregress y treat##post\n\n\nPython 示例\n\nimport numpy as np\nimport pandas as pd\n\nnp.random.seed(0)\nn = 400\nt = np.tile([0, 1], n // 2)                    # 时期：0 = 处理前，1 = 处理后\ng = np.repeat(np.arange(n // 2), 2)            # 个体编号\ntreat = (g &lt; n // 4).astype(int)               # 前 1/4 个体为处理组\npost = t                                       # 处理仅在第 1 期发生\n\n# 真实处理效应 = 2\ny = 5 + 3*t + 1*treat + 2*treat*post + np.random.normal(0, 0.5, n)\ndf = pd.DataFrame({\"g\": g, \"t\": t, \"treat\": treat, \"post\": post, \"y\": y})\n\n# DiD 估计量\ndid = (df[(df.treat==1)&(df.post==1)].y.mean() - df[(df.treat==1)&(df.post==0)].y.mean()) \\\n    - (df[(df.treat==0)&(df.post==1)].y.mean() - df[(df.treat==0)&(df.post==0)].y.mean())\nprint(f\"DiD 估计量 ≈ {did:.3f}（真实值 = 2.000）\")\n\nDiD 估计量 ≈ 2.057（真实值 = 2.000）",
     "crumbs": [
       "因果推断",
       "<span class='chapter-number'>12</span>  <span class='chapter-title'>双重差分（DiD）</span>"
@@ -225,9 +225,9 @@
   {
     "objectID": "chapters/02-did.html#小结",
     "href": "chapters/02-did.html#小结",
-    "title": "12  双重差分（DiD）",
-    "section": "12.2 小结",
-    "text": "12.2 小结\nDiD 估计量就是回归中交互项 treat × post 的系数。平行趋势假设是 DiD 有效性的关键，后续章节会讨论事件研究图（event study）与交叠处理等现代扩展。",
+    "title": "双重差分（DiD）",
+    "section": "小结",
+    "text": "小结\nDiD 估计量就是回归中交互项 treat × post 的系数。平行趋势假设是 DiD 有效性的关键，后续章节会讨论事件研究图（event study）与交叠处理等现代扩展。",
     "crumbs": [
       "因果推断",
       "<span class='chapter-number'>12</span>  <span class='chapter-title'>双重差分（DiD）</span>"

@@ -1,5 +1,6 @@
 ---
 title: "前言"
+title-block-style: none
 ---
 
 **[中文](index.html) | [English](../en/index.html)**

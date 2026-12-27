@@ -51,9 +51,16 @@ a:hover {
   gap: 0.6em;
 }
 
-/* 去掉标题上边距，确保和 logo 同一行 */
+/* 去掉标题上下边距、压缩行高，确保和 logo 同一行且垂直居中 */
 .sidebar-header-stacked .sidebar-title {
   margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  line-height: 1 !important;
+}
+
+.sidebar-header-stacked .sidebar-title a {
+  line-height: 1 !important;
+  vertical-align: middle;
 }
 
 /* 侧边栏小头像 logo：圆形、固定小尺寸 */
@@ -72,4 +79,9 @@ a:hover {
 /* 侧边栏顶部暗红细线，呼应头像 */
 .sidebar-header {
   border-bottom: 2px solid #8D1919;
+}
+
+/* 隐藏首页的封面标题块，让「前言」像普通章节一样显示 */
+#title-block-header {
+  display: none !important;
 }
