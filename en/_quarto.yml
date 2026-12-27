@@ -16,7 +16,6 @@ book:
   favicon: images/avatar.jpg
   chapters:
     - index.qmd
-    - about.qmd
     - part: "Calculus"
       chapters:
         - chapters/calculus.qmd
